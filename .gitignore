@@ -7,3 +7,8 @@
 !/stormfront/annual_counts.csv
 !/stormfront/coverage.csv
 !/stormfront/count.py
+!/stormfront-avatars/README.md
+!/stormfront-avatars/avatars.csv
+!/stormfront-avatars/cluster_counts.csv
+!/stormfront-avatars/verify.py
+!/stormfront-avatars/SHA256SUMS

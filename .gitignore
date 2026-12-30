@@ -17,3 +17,12 @@
 !/stormfront-groups/overlap.csv
 !/stormfront-groups/membership_counts.csv
 !/stormfront-groups/build.py
+!/national-vanguard/README.md
+!/national-vanguard/article_index.csv
+!/national-vanguard/editor_summary.csv
+!/national-vanguard/year_summary.csv
+!/national-vanguard/monthly_counts.csv
+!/national-vanguard/selection_overlap.csv
+!/national-vanguard/selection_rules.csv
+!/national-vanguard/verify.py
+!/national-vanguard/SHA256SUMS

@@ -1,0 +1,7 @@
+﻿flag,rows,case_insensitive_body_substrings_any,evidence
+environment,289,environmental | environmentalism | environmentalist | climate change | global warming,Documented and verified
+ecology,202,ecology | ecological | ecosystem | biodiversity | habitat,Documented and verified
+environment_narrow,249,environmental,"Equivalent test, original rule unknown"
+ecology_narrow,107,ecology | ecological | ecosystem,"Equivalent test, original rule unknown"
+climate,58,,Saved selection only
+land_soil,3932,land | soil,"Equivalent test, original rule unknown"

@@ -2,7 +2,7 @@
 
 **Jesse Callahan Bryant · Version 1.0**
 
-[Annual counts](annual_counts.csv) · [Coverage by forum](coverage.csv) · [Reproduction script](count.py)
+[Annual counts](annual_counts.csv) · [Coverage by forum](coverage.csv) · [Reproduction script](count.py) · [Papers using the archive](#papers-using-the-archive)
 
 This dataset describes activity in **135 forum sections** on Stormfront, a white nationalist discussion site. It counts **12,278,449 records** across 148 source files. The earliest observed post date is 2001-08-28 and the latest is 2022-01-28. The tables report the contents of the available exports. The extent of missing or deleted material is unknown.
 
@@ -78,6 +78,18 @@ python3 stormfront/count.py --out rebuilt /path/to/all_stormfront/*.zip /path/to
 ```
 
 Check the output against the table above. The script expects seven category ZIPs containing 148 CSV files. Matching file counts alone cannot establish that two collections are identical.
+
+## Papers using the archive
+
+Both studies used post-level records from selected forums. The public tables summarize activity by forum and year. The posts, avatars, and social group memberships used in the studies remain private.
+
+- Bryant, Jesse Callahan. 2026. “[Front-Stage Politics: Visual Identity and Discourse on the Far Right](https://doi.org/10.1080/00380253.2025.2581317).” *The Sociological Quarterly* 67(2), 268–289. First published online November 19, 2025.
+
+  The study examined more than 8,000 avatars and over 300,000 posts from **Ideology and Philosophy** (forum 9) to explore how users’ visual identities related to their language.
+
+- Bryant, Jesse Callahan. 2026. “[Christian, pagan, positivist: the religious repertoires of white nationalism](https://doi.org/10.1093/socpro/spag062).” *Social Problems*, spag062. Published online September 17, 2026.
+
+  The study combined 698,128 posts from **Ideology and Philosophy** (forum 9) and **Politics & Continuing Crises** (forum 191) with data on voluntary social group memberships to examine religious differences in white nationalist discourse.
 
 ## Suggested citation
 

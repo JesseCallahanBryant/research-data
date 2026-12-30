@@ -2,13 +2,23 @@
 
 **Jesse Callahan Bryant · Version 1.0**
 
-[Group directory](groups.csv) · [Download the overlap network](https://raw.githubusercontent.com/JesseCallahanBryant/research-data/main/stormfront-groups/overlap.csv) · [Membership distribution](membership_counts.csv) · [Rebuild the tables](build.py)
-
 Stormfront’s social groups were opt-in spaces organized around interests, places, politics, religion, and other affiliations. This collection describes the groups and measures how often the same account labels appeared on different membership lists. It is separate from the [forum post archive](../stormfront/).
 
 **Content warning.** The directory preserves original group titles, including racist and antisemitic language. The public files omit individual rosters, usernames as membership data, account IDs, group descriptions, and conversations. They include small groups and overlaps of one member. Please avoid attempts to identify individuals or infer their beliefs from membership.
 
+## Data access
+
+**[Download public data (ZIP)](https://github.com/JesseCallahanBryant/research-data/releases/download/stormfront-groups-v1.0/stormfront-groups-v1.0.zip)**
+
+This ZIP contains the group directory, shared membership network, membership distribution, documentation, and code. No GitHub account is needed. Open the ZIP and use Excel or Numbers to read the CSV tables.
+
+**Request additional research data**
+
+For questions about access to additional materials, methods, or potential collaborations, email Jesse Callahan Bryant at [jesse.callahan.bryant@gmail.com](mailto:jesse.callahan.bryant@gmail.com?subject=Stormfront%20social%20groups%20data%20request). Individual membership rosters remain private.
+
 ## Coverage
+
+[Group directory](groups.csv) · [Download the overlap network](https://raw.githubusercontent.com/JesseCallahanBryant/research-data/main/stormfront-groups/overlap.csv) · [Membership distribution](membership_counts.csv) · [Rebuild the tables](build.py)
 
 | Measure | Count |
 | --- | ---: |

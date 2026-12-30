@@ -2,11 +2,17 @@
 
 **Jesse Callahan Bryant · Version 1.0**
 
-> **How to request the full dataset**
->
-> For the text and metadata of 12,278,449 Stormfront post records, email Jesse Callahan Bryant at [jesse.callahan.bryant@gmail.com](mailto:jesse.callahan.bryant@gmail.com?subject=Stormfront%20forum%20data%20request). Click the address or copy it into your email app. No GitHub account is needed.
->
-> The public forum activity download contains summary counts only. The original files total about 8.84 GB uncompressed.
+## Data access
+
+**[Download public data (ZIP)](https://github.com/JesseCallahanBryant/research-data/releases/download/stormfront-v1.0/stormfront-v1.0.zip)**
+
+This ZIP contains annual post counts, coverage by forum, documentation, and code. No GitHub account is needed. Open the ZIP and use Excel or Numbers to read the CSV tables.
+
+**Request additional research data**
+
+To request the full text and metadata of 12,278,449 post records (about 8.84 GB uncompressed), email Jesse Callahan Bryant at [jesse.callahan.bryant@gmail.com](mailto:jesse.callahan.bryant@gmail.com?subject=Stormfront%20forum%20data%20request). You can also use this address for questions about methods or potential collaborations.
+
+## Collection overview
 
 [Annual counts](annual_counts.csv) · [Coverage by forum](coverage.csv) · [Collection methods](#collection-methods) · [Wording for papers](#wording-for-papers) · [Counting script](count.py) · [Papers using the archive](#papers-using-the-archive)
 

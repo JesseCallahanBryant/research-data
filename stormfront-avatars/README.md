@@ -6,11 +6,17 @@ This collection contains the 8,139 avatar images with cluster assignments used i
 
 **Content warning.** The images may contain racist and antisemitic imagery, extremist symbols, offensive text, or recognizable people. An avatar may depict someone other than the account holder. A person’s appearance in an avatar provides no evidence of their membership or beliefs. Please do not attempt to identify individuals. The release grants no license to third-party artwork or photographs.
 
-## Download
+## Data access
 
-[Download the images and data (ZIP, 52.9 MB)](https://github.com/JesseCallahanBryant/research-data/releases/download/stormfront-avatars-v1.0/stormfront-avatars-v1.0.zip) · [SHA-256 checksum](SHA256SUMS) · [Release notes](https://github.com/JesseCallahanBryant/research-data/releases/tag/stormfront-avatars-v1.0)
+**[Download public data (ZIP, 52.9 MB)](https://github.com/JesseCallahanBryant/research-data/releases/download/stormfront-avatars-v1.0/stormfront-avatars-v1.0.zip)**
 
-The ZIP contains the images, both tables, this collection’s documentation and the [verification script](verify.py). GitHub’s automatically generated source archives omit the images. For annual post counts across the forums, see [Stormfront forum activity](../stormfront/).
+This ZIP contains the 8,139 images, both CSV tables, documentation, and verification code. No GitHub account is needed. Open the ZIP and look in the `images` folder for the PNG files.
+
+**Request additional research data**
+
+For questions about access to additional materials, methods, or potential collaborations, email Jesse Callahan Bryant at [jesse.callahan.bryant@gmail.com](mailto:jesse.callahan.bryant@gmail.com?subject=Stormfront%20avatars%20data%20request). The mapping between images and account IDs remains private.
+
+[SHA-256 checksum](SHA256SUMS) · [Release notes](https://github.com/JesseCallahanBryant/research-data/releases/tag/stormfront-avatars-v1.0) · [Stormfront forum activity](../stormfront/)
 
 ## How to use the files
 

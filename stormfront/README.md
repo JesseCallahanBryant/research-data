@@ -2,6 +2,12 @@
 
 **Jesse Callahan Bryant · Version 1.0**
 
+> **How to request the full dataset**
+>
+> For the text and metadata of 12,278,449 Stormfront post records, email Jesse Callahan Bryant at [jesse.callahan.bryant@gmail.com](mailto:jesse.callahan.bryant@gmail.com?subject=Stormfront%20forum%20data%20request). Click the address or copy it into your email app. No GitHub account is needed.
+>
+> The public forum activity download contains summary counts only. The original files total about 8.84 GB uncompressed.
+
 [Annual counts](annual_counts.csv) · [Coverage by forum](coverage.csv) · [Collection methods](#collection-methods) · [Wording for papers](#wording-for-papers) · [Counting script](count.py) · [Papers using the archive](#papers-using-the-archive)
 
 This dataset describes activity in **135 forum sections** on Stormfront, a white nationalist discussion site. It counts **12,278,449 records** across 148 source files. The earliest observed post date is 2001-08-28 and the latest is 2022-01-28. The tables report the contents of the available exports. The extent of missing or deleted material is unknown.
@@ -103,7 +109,7 @@ Check the output against the table above. The script expects seven category ZIPs
 
 ## Papers using the archive
 
-Both studies used post-level records from selected forums. The public tables summarize activity by forum and year. The posts and individual membership rosters remain private. The [social groups dataset](../stormfront-groups/) reports group sizes and pairwise overlaps. The [avatar collection](../stormfront-avatars/) is available separately with randomized filenames and no account IDs.
+Both studies used post-level records from selected forums. Researchers can request the forum posts by email using the address above. Individual membership rosters remain private. The [social groups dataset](../stormfront-groups/) reports group sizes and pairwise overlaps. The [avatar collection](../stormfront-avatars/) is available separately with randomized filenames and no account IDs.
 
 - Bryant, Jesse Callahan. 2026. “[Front-Stage Politics: Visual Identity and Discourse on the Far Right](https://doi.org/10.1080/00380253.2025.2581317).” *The Sociological Quarterly* 67(2), 268–289. First published online November 19, 2025.
 

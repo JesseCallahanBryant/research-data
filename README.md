@@ -2,6 +2,12 @@
 
 [Jesse Callahan Bryant](https://github.com/JesseCallahanBryant)
 
+> **Looking for the full Stormfront forum posts?**
+>
+> Email Jesse Callahan Bryant at [jesse.callahan.bryant@gmail.com](mailto:jesse.callahan.bryant@gmail.com?subject=Stormfront%20forum%20data%20request) to request the full dataset, including post text and metadata. No GitHub account is needed.
+>
+> The public forum activity files contain summary counts only. You can [download the public tables, documentation, and code as a ZIP](https://github.com/JesseCallahanBryant/research-data/archive/refs/heads/main.zip). The avatar images have a separate download below.
+
 Each collection has its own folder with data, documentation, and instructions for reproducing the published tables.
 
 | Collection | Coverage | Download |

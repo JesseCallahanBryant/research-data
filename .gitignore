@@ -12,3 +12,8 @@
 !/stormfront-avatars/cluster_counts.csv
 !/stormfront-avatars/verify.py
 !/stormfront-avatars/SHA256SUMS
+!/stormfront-groups/README.md
+!/stormfront-groups/groups.csv
+!/stormfront-groups/overlap.csv
+!/stormfront-groups/membership_counts.csv
+!/stormfront-groups/build.py

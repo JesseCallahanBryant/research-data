@@ -103,7 +103,7 @@ Check the output against the table above. The script expects seven category ZIPs
 
 ## Papers using the archive
 
-Both studies used post-level records from selected forums. The public tables summarize activity by forum and year. The posts and social group memberships remain private. The [avatar collection](../stormfront-avatars/) is available separately with randomized filenames and no account IDs.
+Both studies used post-level records from selected forums. The public tables summarize activity by forum and year. The posts and individual membership rosters remain private. The [social groups dataset](../stormfront-groups/) reports group sizes and pairwise overlaps. The [avatar collection](../stormfront-avatars/) is available separately with randomized filenames and no account IDs.
 
 - Bryant, Jesse Callahan. 2026. “[Front-Stage Politics: Visual Identity and Discourse on the Far Right](https://doi.org/10.1080/00380253.2025.2581317).” *The Sociological Quarterly* 67(2), 268–289. First published online November 19, 2025.
 

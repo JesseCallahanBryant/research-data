@@ -2,7 +2,7 @@
 
 **Jesse Callahan Bryant · Version 1.0**
 
-[Annual counts](annual_counts.csv) · [Coverage by forum](coverage.csv) · [Reproduction script](count.py) · [Papers using the archive](#papers-using-the-archive)
+[Annual counts](annual_counts.csv) · [Coverage by forum](coverage.csv) · [Collection methods](#collection-methods) · [Wording for papers](#wording-for-papers) · [Counting script](count.py) · [Papers using the archive](#papers-using-the-archive)
 
 This dataset describes activity in **135 forum sections** on Stormfront, a white nationalist discussion site. It counts **12,278,449 records** across 148 source files. The earliest observed post date is 2001-08-28 and the latest is 2022-01-28. The tables report the contents of the available exports. The extent of missing or deleted material is unknown.
 
@@ -18,6 +18,28 @@ This dataset describes activity in **135 forum sections** on Stormfront, a white
 | Suggestions and Frequently Asked Questions | 1 | 1 | 31,784 | 0 | 31,784 |
 | White Singles | 2 | 2 | 166,252 | 3 | 166,255 |
 | **Total** | 135 | 148 | 12,278,316 | 133 | 12,278,449 |
+
+## Collection methods
+
+In 2022, Jesse Callahan Bryant sought to collect every publicly accessible post across all of Stormfront’s discussion forums. The collection covered the history of each forum available at the time. It excluded blog entries and conversations within Stormfront’s social groups. The separate group membership data used in one of the [published studies](#papers-using-the-archive) are outside the scope of this archive.
+
+According to Bryant’s account, a proprietary web scraping system made repeated requests over an extended period. Cloudflare’s automated access restrictions slowed collection. The original collection code is unavailable. The [counting script](count.py) starts from the archived CSV files and reproduces the public tables.
+
+The collection aimed for a census of accessible forum posts. The surviving exports cannot establish whether every eligible post was captured or how much material had disappeared before collection. The dates in the [coverage table](coverage.csv) describe when users posted, not when the scraper visited each forum.
+
+## Wording for papers
+
+Adapt the passage that matches the data you used and include the [dataset citation](#suggested-citation) in your references.
+
+**For studies using the public annual counts**
+
+> We analyzed annual counts of Stormfront forum posts from Bryant’s *Stormfront forum activity, 2001–2022* (version 1.0). The 2022 collection sought to capture all publicly accessible discussion forum posts and excluded blogs and conversations within social groups. The annual counts cover 12,278,316 dated records across 135 forum sections. An additional 133 records lacked a usable date and appear only in the forum totals. Counts represent archived records and may include duplicates.
+
+**For studies using the underlying posts**
+
+> We drew on the Stormfront archive assembled by Jesse Callahan Bryant in 2022. A proprietary web scraping system collected posts through repeated requests across the site’s discussion forums. The collection targeted all publicly accessible forum posts, excluding blogs and conversations within social groups. The archive contains 12,278,449 records across 135 forum sections. The original scraping code is unavailable, and the completeness of the archive cannot be independently verified from the exports alone.
+
+For a study of selected posts, report the forum names or IDs, date range, inclusion criteria, treatment of duplicates and missing dates, and final sample size. Describe any separately collected material, such as avatars or group memberships, and how you linked it to the posts.
 
 ## How to read the counts
 

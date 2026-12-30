@@ -1,0 +1,9 @@
+# Only explicitly reviewed release files belong here.
+*
+!*/
+!.gitignore
+!/README.md
+!/stormfront/README.md
+!/stormfront/annual_counts.csv
+!/stormfront/coverage.csv
+!/stormfront/count.py

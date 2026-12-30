@@ -13,6 +13,14 @@ This dataset contains the full saved text of **7,932 website entries** dated Sep
 
 For help with the files or questions about collection methods, email [jesse.callahan.bryant@gmail.com](mailto:jesse.callahan.bryant@gmail.com?subject=National%20Vanguard%20data%20request).
 
+## About National Vanguard
+
+*National Vanguard* is a white supremacist publication with roots in the American neo-Nazi movement. Its print edition served as the official magazine of the [National Alliance](https://findingaids.lib.udel.edu/repositories/2/archival_objects/209374), an organization William Luther Pierce founded in 1974. In 1978, Pierce [renamed the Alliance newspaper *Attack!*](https://www.splcenter.org/wp-content/uploads/1999/03/ir93-winter-1999.pdf#page=8) and adopted a more formal style of political commentary under the new title *National Vanguard*.
+
+The publication’s influence extended beyond its readership. *Attack!* serialized Pierce’s novel *The Turner Diaries*, which later [inspired the white supremacist terrorist group the Order](https://go.adl.org/sites/default/files/ADL-Report-1996-The-Literature-of-the-Apocalypse-Far-Right-Voices-of-Violence.pdf#page=11). After Pierce died in 2002, the [Alliance fractured](https://www.adl.org/resources/backgrounder/national-alliance-backgrounder). [Magazine editor Kevin Alfred Strom](https://www.splcenter.org/wp-content/uploads/2005/10/ir119-fall-2005.pdf#page=8) also ran the publication’s website, where older movement writings circulated alongside contemporary commentary and transcripts of the radio program *American Dissident Voices*.
+
+For example, two posts reproduce a reader exchange from the December 1982 print issue. It appeared online in December 2014 (`NV07505`) and again in December 2019 (`NV01890`). Small wording changes give the two versions different `body_id` values. The posting dates tell us when editors recirculated the exchange, decades after it first appeared in print.
+
 ## Coverage and provenance
 
 The website archive was collected in 2023. Research notes describe a Python scraper using BeautifulSoup. The original scraper and crawl logs are unavailable. The preserved exports contain a title, an editor label, a year, a date and a text field. They do not include a separate URL field, original media files or a verified author field.

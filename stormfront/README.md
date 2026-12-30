@@ -1,27 +1,37 @@
 # Stormfront forum activity
 
-**Jesse Callahan Bryant · Version 0.1 · Three forum sections**
+**Jesse Callahan Bryant · Version 1.0**
 
-This release counts records in three exports from Stormfront, a white nationalist discussion forum. It covers **705,766 records**. Of these, **705,761** have a usable calendar date. The [annual counts](annual_counts.csv) show how the volume of recorded posts varied within each section. The [coverage table](coverage.csv) gives the observed date range and reconciles the totals.
+[Annual counts](annual_counts.csv) · [Coverage by forum](coverage.csv) · [Reproduction script](count.py)
 
-| Forum section | First observed date | Last observed date | Dated | Undated | Total |
-| --- | --- | --- | ---: | ---: | ---: |
-| Ideology and Philosophy | 2001-09-12 | 2022-01-03 | 369,976 | 1 | 369,977 |
-| Politics & Continuing Crises | 2001-09-12 | 2022-01-04 | 328,149 | 2 | 328,151 |
-| Gaming | 2002-10-28 | 2021-12-18 | 7,636 | 2 | 7,638 |
-| **Total** | | | **705,761** | **5** | **705,766** |
+This dataset describes activity in **135 forum sections** on Stormfront, a white nationalist discussion site. It counts **12,278,449 records** across 148 source files. The earliest observed post date is 2001-08-28 and the latest is 2022-01-28. The tables report the contents of the available exports. The extent of missing or deleted material is unknown.
+
+**Content note.** Section titles appear as recorded in the source and include racist and antisemitic language. The public tables exclude post text, thread titles, account identifiers, locations, and links to user content.
+
+| Source category | Forums | Files | Dated | Undated | Total |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| General | 36 | 38 | 3,560,154 | 47 | 3,560,201 |
+| International | 81 | 81 | 3,037,659 | 5 | 3,037,664 |
+| Introduction to Stormfront | 4 | 4 | 81,396 | 1 | 81,397 |
+| News | 7 | 15 | 3,991,447 | 60 | 3,991,507 |
+| Open Forums (open to guests) | 4 | 7 | 1,409,624 | 17 | 1,409,641 |
+| Suggestions and Frequently Asked Questions | 1 | 1 | 31,784 | 0 | 31,784 |
+| White Singles | 2 | 2 | 166,252 | 3 | 166,255 |
+| **Total** | 135 | 148 | 12,278,316 | 133 | 12,278,449 |
 
 ## How to read the counts
 
 One record corresponds to one nonempty CSV row after the header, including rows where the post body is blank. The exports lack a stable post identifier, so duplicate posts may be present. Counts measure records in the exports. They cannot establish the number of unique posts, participants, or threads.
 
-The three sections are a subset of Stormfront. Their recorded activity may reflect gaps in collection, moderation, or deletion. Missing years have no dated records in the export and should be treated as unknown when estimating activity. The first and last years can be partial. For example, the 2022 entries for Politics & Continuing Crises end on January 4.
+Changes in recorded activity can reflect gaps in collection, moderation, or deletion. Compare sections over matching years and check the coverage table for partial years. Missing years have no dated records in the export and should be treated as unknown when estimating activity. For example, the 2022 entries for Politics & Continuing Crises end on January 4.
 
 ## Source and processing
 
-The source files are private research copies of forum post exports. The original filenames identify each forum by a numeric prefix. Each file has 17 fields. The counting script reads the section label from `forumSection` and the date from `publicationDateOnly` in month-day-year order. It retains the recorded date without a time zone adjustment. Five rows show a relative date in `publicationDate` and `undefined` in the date-only field. Those rows appear only in the coverage totals.
+The source data come from archived CSV exports from Stormfront. Each filename begins with a numeric forum ID. The category labels describe the source archives. The six categories in the main archive are supplemented by the separate General archive. Version 1.0 includes all three sections from the initial release. Appending the earlier tables would double-count them.
 
-The public files exclude post text, thread titles, account identifiers, locations, and links to user content. The original exports remain private. Exact collection dates and the completeness of each forum history have not been independently established.
+The counting script reads UTF-8 CSV records, including quoted multiline fields, and checks each row against its 17-column header. Three sections span multiple files. The script combines nine parts for Newslinks & Articles, four for Opposing Views Forum, and three for Lounge. It uses the original section label from `forumSection`. Some section titles may be truncated in the source. Use `forum_id` for joins.
+
+The script parses `publicationDateOnly` in month-day-year order without a time zone adjustment. The 133 records marked `undefined` contribute only to the coverage table. There are 2,226 observed forum-year combinations across 12,278,316 dated records.
 
 ## Data dictionary
 
@@ -31,6 +41,8 @@ Both CSVs use UTF-8, a header row, and comma separators. Each row in `annual_cou
 | --- | --- | --- |
 | `forum_id` | Both | Integer section identifier from the source filename |
 | `forum` | Both | Section label in the export |
+| `category` | Coverage | Source archive category |
+| `source_files` | Coverage | Number of CSV files combined for the forum |
 | `year` | Annual | Calendar year of the recorded publication date |
 | `records` | Annual | Number of dated rows in that forum and year |
 | `first_date`, `last_date` | Coverage | Earliest and latest usable dates, in YYYY-MM-DD format |
@@ -59,17 +71,14 @@ with open("stormfront/coverage.csv", encoding="utf-8", newline="") as f:
 assert not totals
 ```
 
-Researchers who already hold the same exports can rebuild the tables with [count.py](count.py) and Python 3.9 or later. Run the following from the repository root with the input paths adjusted to your own copies. The output directory must be new.
+Researchers with the private source files can reproduce the tables with Python 3.9 or later. Unpack the outer archive once and leave the six category ZIPs compressed. Adjust the paths below to match the local copies. Use a new directory for the output and supply each source once.
 
 ```sh
-python3 stormfront/count.py --out rebuilt \
-  /path/to/9-ideology-and-philosophy-posts.csv \
-  /path/to/191-politics-continuing-crises-posts.csv \
-  /path/to/212-gaming-posts.csv
+python3 stormfront/count.py --out rebuilt /path/to/all_stormfront/*.zip /path/to/General.zip
 ```
 
-The script also accepts a ZIP containing those files. It reads only sections 9, 191, and 212 and stops if a section is missing or appears in multiple files.
+Check the output against the table above. The script expects seven category ZIPs containing 148 CSV files. Matching file counts alone cannot establish that two collections are identical.
 
 ## Suggested citation
 
-Bryant, Jesse Callahan. *Stormfront forum activity, 2001–2022. Three forum sections.* Version 0.1. [Research data on GitHub](https://github.com/JesseCallahanBryant/research-data/tree/main/stormfront).
+Bryant, Jesse Callahan. *Stormfront forum activity, 2001–2022.* Version 1.0. [Research data on GitHub](https://github.com/JesseCallahanBryant/research-data/tree/stormfront-v1.0/stormfront).

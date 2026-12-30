@@ -1,4 +1,25 @@
 forum_id,forum,year,records
+8,Lounge,2001,6550
+8,Lounge,2002,46829
+8,Lounge,2003,78242
+8,Lounge,2004,108975
+8,Lounge,2005,139298
+8,Lounge,2006,108152
+8,Lounge,2007,92138
+8,Lounge,2008,78652
+8,Lounge,2009,83454
+8,Lounge,2010,56734
+8,Lounge,2011,50472
+8,Lounge,2012,39647
+8,Lounge,2013,51512
+8,Lounge,2014,51990
+8,Lounge,2015,44963
+8,Lounge,2016,41742
+8,Lounge,2017,41948
+8,Lounge,2018,23603
+8,Lounge,2019,14971
+8,Lounge,2020,16133
+8,Lounge,2021,21370
 9,Ideology and Philosophy,2001,1531
 9,Ideology and Philosophy,2002,4651
 9,Ideology and Philosophy,2003,8882
@@ -21,6 +42,1908 @@ forum_id,forum,year,records
 9,Ideology and Philosophy,2020,11537
 9,Ideology and Philosophy,2021,7720
 9,Ideology and Philosophy,2022,9
+12,Newslinks & Articles,2001,4794
+12,Newslinks & Articles,2002,26148
+12,Newslinks & Articles,2003,33174
+12,Newslinks & Articles,2004,11608
+12,Newslinks & Articles,2005,37413
+12,Newslinks & Articles,2006,126160
+12,Newslinks & Articles,2007,189209
+12,Newslinks & Articles,2008,288518
+12,Newslinks & Articles,2009,313709
+12,Newslinks & Articles,2010,291351
+12,Newslinks & Articles,2011,236950
+12,Newslinks & Articles,2012,291727
+12,Newslinks & Articles,2013,307199
+12,Newslinks & Articles,2014,251580
+12,Newslinks & Articles,2015,246505
+12,Newslinks & Articles,2016,266844
+12,Newslinks & Articles,2017,196942
+12,Newslinks & Articles,2018,131829
+12,Newslinks & Articles,2019,122510
+12,Newslinks & Articles,2020,122988
+12,Newslinks & Articles,2021,111338
+12,Newslinks & Articles,2022,7472
+14,Opposing Views Forum,2001,10350
+14,Opposing Views Forum,2002,43462
+14,Opposing Views Forum,2003,63461
+14,Opposing Views Forum,2004,52995
+14,Opposing Views Forum,2005,69440
+14,Opposing Views Forum,2006,100731
+14,Opposing Views Forum,2007,95845
+14,Opposing Views Forum,2008,121058
+14,Opposing Views Forum,2009,109412
+14,Opposing Views Forum,2010,67122
+14,Opposing Views Forum,2011,60358
+14,Opposing Views Forum,2012,40029
+14,Opposing Views Forum,2013,52165
+14,Opposing Views Forum,2014,29920
+14,Opposing Views Forum,2015,22759
+14,Opposing Views Forum,2016,13980
+14,Opposing Views Forum,2017,12204
+14,Opposing Views Forum,2018,12240
+14,Opposing Views Forum,2019,14272
+14,Opposing Views Forum,2020,14213
+14,Opposing Views Forum,2021,11243
+15,Suggestions for this Board,2001,160
+15,Suggestions for this Board,2002,909
+15,Suggestions for this Board,2003,1525
+15,Suggestions for this Board,2004,2797
+15,Suggestions for this Board,2005,2589
+15,Suggestions for this Board,2006,5440
+15,Suggestions for this Board,2007,7001
+15,Suggestions for this Board,2008,2353
+15,Suggestions for this Board,2009,2031
+15,Suggestions for this Board,2010,747
+15,Suggestions for this Board,2011,1123
+15,Suggestions for this Board,2012,639
+15,Suggestions for this Board,2013,885
+15,Suggestions for this Board,2014,1142
+15,Suggestions for this Board,2015,559
+15,Suggestions for this Board,2016,308
+15,Suggestions for this Board,2017,318
+15,Suggestions for this Board,2018,667
+15,Suggestions for this Board,2019,138
+15,Suggestions for this Board,2020,267
+15,Suggestions for this Board,2021,186
+16,Questions about this Board,2001,136
+16,Questions about this Board,2002,706
+16,Questions about this Board,2003,2056
+16,Questions about this Board,2004,6310
+16,Questions about this Board,2005,6920
+16,Questions about this Board,2006,5875
+16,Questions about this Board,2007,4777
+16,Questions about this Board,2008,4689
+16,Questions about this Board,2009,5721
+16,Questions about this Board,2010,4730
+16,Questions about this Board,2011,4835
+16,Questions about this Board,2012,4204
+16,Questions about this Board,2013,3406
+16,Questions about this Board,2014,3534
+16,Questions about this Board,2015,2284
+16,Questions about this Board,2016,1881
+16,Questions about this Board,2017,1819
+16,Questions about this Board,2018,1592
+16,Questions about this Board,2019,1554
+16,Questions about this Board,2020,1341
+16,Questions about this Board,2021,1214
+19,Quotations,2001,116
+19,Quotations,2002,735
+19,Quotations,2003,947
+19,Quotations,2004,1278
+19,Quotations,2005,1588
+19,Quotations,2006,2869
+19,Quotations,2007,2116
+19,Quotations,2008,2417
+19,Quotations,2009,2245
+19,Quotations,2010,1774
+19,Quotations,2011,1701
+19,Quotations,2012,1274
+19,Quotations,2013,1223
+19,Quotations,2014,1255
+19,Quotations,2015,1080
+19,Quotations,2016,1054
+19,Quotations,2017,922
+19,Quotations,2018,346
+19,Quotations,2019,294
+19,Quotations,2020,314
+19,Quotations,2021,343
+20,Poetry and Creative Writing,2001,154
+20,Poetry and Creative Writing,2002,1246
+20,Poetry and Creative Writing,2003,1511
+20,Poetry and Creative Writing,2004,3719
+20,Poetry and Creative Writing,2005,3793
+20,Poetry and Creative Writing,2006,2881
+20,Poetry and Creative Writing,2007,2051
+20,Poetry and Creative Writing,2008,3180
+20,Poetry and Creative Writing,2009,2681
+20,Poetry and Creative Writing,2010,1235
+20,Poetry and Creative Writing,2011,933
+20,Poetry and Creative Writing,2012,890
+20,Poetry and Creative Writing,2013,906
+20,Poetry and Creative Writing,2014,774
+20,Poetry and Creative Writing,2015,794
+20,Poetry and Creative Writing,2016,575
+20,Poetry and Creative Writing,2017,417
+20,Poetry and Creative Writing,2018,152
+20,Poetry and Creative Writing,2019,325
+20,Poetry and Creative Writing,2020,348
+20,Poetry and Creative Writing,2021,267
+21,Graphics,2001,324
+21,Graphics,2002,2867
+21,Graphics,2003,5582
+21,Graphics,2004,6340
+21,Graphics,2005,4652
+21,Graphics,2006,5014
+21,Graphics,2007,5405
+21,Graphics,2008,6871
+21,Graphics,2009,8157
+21,Graphics,2010,4440
+21,Graphics,2011,3579
+21,Graphics,2012,6201
+21,Graphics,2013,6636
+21,Graphics,2014,6075
+21,Graphics,2015,3809
+21,Graphics,2016,5160
+21,Graphics,2017,4407
+21,Graphics,2018,3238
+21,Graphics,2019,1935
+21,Graphics,2020,1316
+21,Graphics,2021,1222
+22,Stormfront Nederland & Vlaanderen,2004,3
+22,Stormfront Nederland & Vlaanderen,2005,1
+22,Stormfront Nederland & Vlaanderen,2008,2
+22,Stormfront Nederland & Vlaanderen,2009,16
+22,Stormfront Nederland & Vlaanderen,2010,12
+22,Stormfront Nederland & Vlaanderen,2011,10
+22,Stormfront Nederland & Vlaanderen,2012,25
+22,Stormfront Nederland & Vlaanderen,2013,36
+22,Stormfront Nederland & Vlaanderen,2014,16
+22,Stormfront Nederland & Vlaanderen,2015,39
+28,Education and Homeschooling,2001,126
+28,Education and Homeschooling,2002,889
+28,Education and Homeschooling,2003,1309
+28,Education and Homeschooling,2004,2732
+28,Education and Homeschooling,2005,3789
+28,Education and Homeschooling,2006,4396
+28,Education and Homeschooling,2007,3769
+28,Education and Homeschooling,2008,3054
+28,Education and Homeschooling,2009,3427
+28,Education and Homeschooling,2010,2207
+28,Education and Homeschooling,2011,1860
+28,Education and Homeschooling,2012,1172
+28,Education and Homeschooling,2013,1457
+28,Education and Homeschooling,2014,1382
+28,Education and Homeschooling,2015,739
+28,Education and Homeschooling,2016,464
+28,Education and Homeschooling,2017,521
+28,Education and Homeschooling,2018,308
+28,Education and Homeschooling,2019,447
+28,Education and Homeschooling,2020,338
+28,Education and Homeschooling,2021,396
+30,"Privacy, Network Security & Encryption",2001,79
+30,"Privacy, Network Security & Encryption",2002,380
+30,"Privacy, Network Security & Encryption",2003,1526
+30,"Privacy, Network Security & Encryption",2004,3206
+30,"Privacy, Network Security & Encryption",2005,5100
+30,"Privacy, Network Security & Encryption",2006,5457
+30,"Privacy, Network Security & Encryption",2007,4944
+30,"Privacy, Network Security & Encryption",2008,4196
+30,"Privacy, Network Security & Encryption",2009,4268
+30,"Privacy, Network Security & Encryption",2010,3009
+30,"Privacy, Network Security & Encryption",2011,2632
+30,"Privacy, Network Security & Encryption",2012,2440
+30,"Privacy, Network Security & Encryption",2013,2466
+30,"Privacy, Network Security & Encryption",2014,775
+30,"Privacy, Network Security & Encryption",2015,735
+30,"Privacy, Network Security & Encryption",2016,524
+30,"Privacy, Network Security & Encryption",2017,415
+30,"Privacy, Network Security & Encryption",2018,309
+30,"Privacy, Network Security & Encryption",2019,372
+30,"Privacy, Network Security & Encryption",2020,433
+30,"Privacy, Network Security & Encryption",2021,229
+32,Health and Fitness,2001,215
+32,Health and Fitness,2002,2067
+32,Health and Fitness,2003,4781
+32,Health and Fitness,2004,7131
+32,Health and Fitness,2005,9016
+32,Health and Fitness,2006,10768
+32,Health and Fitness,2007,9943
+32,Health and Fitness,2008,8702
+32,Health and Fitness,2009,8895
+32,Health and Fitness,2010,6124
+32,Health and Fitness,2011,5420
+32,Health and Fitness,2012,4678
+32,Health and Fitness,2013,3996
+32,Health and Fitness,2014,4254
+32,Health and Fitness,2015,2895
+32,Health and Fitness,2016,2641
+32,Health and Fitness,2017,2722
+32,Health and Fitness,2018,1438
+32,Health and Fitness,2019,1018
+32,Health and Fitness,2020,1369
+32,Health and Fitness,2021,943
+33,Music and Entertainment,2001,1023
+33,Music and Entertainment,2002,7484
+33,Music and Entertainment,2003,16085
+33,Music and Entertainment,2004,20860
+33,Music and Entertainment,2005,25318
+33,Music and Entertainment,2006,39605
+33,Music and Entertainment,2007,32265
+33,Music and Entertainment,2008,25697
+33,Music and Entertainment,2009,21891
+33,Music and Entertainment,2010,17965
+33,Music and Entertainment,2011,19231
+33,Music and Entertainment,2012,13543
+33,Music and Entertainment,2013,11733
+33,Music and Entertainment,2014,11038
+33,Music and Entertainment,2015,8910
+33,Music and Entertainment,2016,7160
+33,Music and Entertainment,2017,6994
+33,Music and Entertainment,2018,4006
+33,Music and Entertainment,2019,4114
+33,Music and Entertainment,2020,4369
+33,Music and Entertainment,2021,4540
+34,Culture and Customs,2001,169
+34,Culture and Customs,2002,2887
+34,Culture and Customs,2003,4338
+34,Culture and Customs,2004,6132
+34,Culture and Customs,2005,9657
+34,Culture and Customs,2006,10204
+34,Culture and Customs,2007,12624
+34,Culture and Customs,2008,13393
+34,Culture and Customs,2009,15220
+34,Culture and Customs,2010,15521
+34,Culture and Customs,2011,12013
+34,Culture and Customs,2012,13374
+34,Culture and Customs,2013,11508
+34,Culture and Customs,2014,10315
+34,Culture and Customs,2015,7627
+34,Culture and Customs,2016,6343
+34,Culture and Customs,2017,5415
+34,Culture and Customs,2018,4926
+34,Culture and Customs,2019,4837
+34,Culture and Customs,2020,4166
+34,Culture and Customs,2021,3240
+34,Culture and Customs,2022,4
+35,"Self Defense, Martial Arts & Preparedness",2001,533
+35,"Self Defense, Martial Arts & Preparedness",2002,3043
+35,"Self Defense, Martial Arts & Preparedness",2003,4662
+35,"Self Defense, Martial Arts & Preparedness",2004,7904
+35,"Self Defense, Martial Arts & Preparedness",2005,13317
+35,"Self Defense, Martial Arts & Preparedness",2006,17750
+35,"Self Defense, Martial Arts & Preparedness",2007,24769
+35,"Self Defense, Martial Arts & Preparedness",2008,30436
+35,"Self Defense, Martial Arts & Preparedness",2009,29858
+35,"Self Defense, Martial Arts & Preparedness",2010,17773
+35,"Self Defense, Martial Arts & Preparedness",2011,12551
+35,"Self Defense, Martial Arts & Preparedness",2012,11085
+35,"Self Defense, Martial Arts & Preparedness",2013,10203
+35,"Self Defense, Martial Arts & Preparedness",2014,6002
+35,"Self Defense, Martial Arts & Preparedness",2015,3700
+35,"Self Defense, Martial Arts & Preparedness",2016,4063
+35,"Self Defense, Martial Arts & Preparedness",2017,1881
+35,"Self Defense, Martial Arts & Preparedness",2018,913
+35,"Self Defense, Martial Arts & Preparedness",2019,830
+35,"Self Defense, Martial Arts & Preparedness",2020,1336
+35,"Self Defense, Martial Arts & Preparedness",2021,1014
+36,History & Revisionism,2001,146
+36,History & Revisionism,2002,2225
+36,History & Revisionism,2003,5250
+36,History & Revisionism,2004,6600
+36,History & Revisionism,2005,9091
+36,History & Revisionism,2006,11815
+36,History & Revisionism,2007,10630
+36,History & Revisionism,2008,12770
+36,History & Revisionism,2009,14482
+36,History & Revisionism,2010,10764
+36,History & Revisionism,2011,7449
+36,History & Revisionism,2012,9650
+36,History & Revisionism,2013,11129
+36,History & Revisionism,2014,8791
+36,History & Revisionism,2015,7108
+36,History & Revisionism,2016,6574
+36,History & Revisionism,2017,5108
+36,History & Revisionism,2018,3297
+36,History & Revisionism,2019,3956
+36,History & Revisionism,2020,3734
+36,History & Revisionism,2021,2938
+37,Stormfront South Africa,2004,1
+37,Stormfront South Africa,2005,1
+37,Stormfront South Africa,2006,1
+37,Stormfront South Africa,2008,5
+37,Stormfront South Africa,2010,18
+37,Stormfront South Africa,2011,35
+37,Stormfront South Africa,2012,558
+37,Stormfront South Africa,2013,981
+37,Stormfront South Africa,2014,827
+37,Stormfront South Africa,2015,324
+37,Stormfront South Africa,2016,205
+37,Stormfront South Africa,2017,309
+37,Stormfront South Africa,2018,273
+37,Stormfront South Africa,2019,343
+37,Stormfront South Africa,2020,194
+37,Stormfront South Africa,2021,116
+38,Stormfront Downunder,2017,1
+39,Stormfront Britain,2006,4
+39,Stormfront Britain,2009,7
+39,Stormfront Britain,2010,29
+39,Stormfront Britain,2011,1781
+39,Stormfront Britain,2012,3183
+39,Stormfront Britain,2013,5474
+39,Stormfront Britain,2014,7239
+39,Stormfront Britain,2015,5644
+39,Stormfront Britain,2016,4323
+39,Stormfront Britain,2017,2392
+39,Stormfront Britain,2018,1939
+39,Stormfront Britain,2019,2551
+39,Stormfront Britain,2020,1045
+39,Stormfront Britain,2021,542
+39,Stormfront Britain,2022,8
+40,Stormfront Canada,2006,1
+40,Stormfront Canada,2011,59
+40,Stormfront Canada,2012,1134
+40,Stormfront Canada,2013,1654
+40,Stormfront Canada,2014,1650
+40,Stormfront Canada,2015,3026
+40,Stormfront Canada,2016,1049
+40,Stormfront Canada,2017,1373
+40,Stormfront Canada,2018,625
+40,Stormfront Canada,2019,768
+40,Stormfront Canada,2020,559
+40,Stormfront Canada,2021,149
+40,Stormfront Canada,2022,5
+41,Stormfront Ireland,2001,121
+41,Stormfront Ireland,2002,2134
+41,Stormfront Ireland,2003,4520
+41,Stormfront Ireland,2004,5734
+41,Stormfront Ireland,2005,6461
+41,Stormfront Ireland,2006,8381
+41,Stormfront Ireland,2007,6846
+41,Stormfront Ireland,2008,5803
+41,Stormfront Ireland,2009,7304
+41,Stormfront Ireland,2010,3397
+41,Stormfront Ireland,2011,2
+42,América Latina,2001,10
+42,América Latina,2002,3272
+42,América Latina,2003,8507
+42,América Latina,2004,7735
+42,América Latina,2005,6509
+42,América Latina,2006,8263
+42,América Latina,2007,2882
+42,América Latina,2008,1170
+42,América Latina,2009,1242
+42,América Latina,2010,761
+42,América Latina,2011,564
+42,América Latina,2012,906
+42,América Latina,2013,2240
+42,América Latina,2014,867
+42,América Latina,2015,624
+42,América Latina,2016,264
+42,América Latina,2017,270
+42,América Latina,2018,452
+42,América Latina,2019,249
+42,América Latina,2020,277
+42,América Latina,2021,78
+42,América Latina,2022,3
+43,Stormfront Srbija,2003,4
+43,Stormfront Srbija,2004,1
+43,Stormfront Srbija,2005,648
+43,Stormfront Srbija,2006,1449
+43,Stormfront Srbija,2007,1333
+43,Stormfront Srbija,2008,365
+43,Stormfront Srbija,2009,512
+43,Stormfront Srbija,2010,222
+43,Stormfront Srbija,2011,755
+43,Stormfront Srbija,2012,1431
+43,Stormfront Srbija,2013,943
+43,Stormfront Srbija,2014,490
+43,Stormfront Srbija,2015,340
+43,Stormfront Srbija,2016,270
+43,Stormfront Srbija,2017,86
+43,Stormfront Srbija,2018,236
+43,Stormfront Srbija,2019,90
+43,Stormfront Srbija,2020,36
+43,Stormfront Srbija,2021,2
+44,Stormfront Baltic / Scandinavia,2001,105
+44,Stormfront Baltic / Scandinavia,2002,1317
+44,Stormfront Baltic / Scandinavia,2003,2223
+44,Stormfront Baltic / Scandinavia,2004,7021
+44,Stormfront Baltic / Scandinavia,2005,7973
+44,Stormfront Baltic / Scandinavia,2006,5418
+44,Stormfront Baltic / Scandinavia,2007,3101
+44,Stormfront Baltic / Scandinavia,2008,1850
+44,Stormfront Baltic / Scandinavia,2009,2329
+44,Stormfront Baltic / Scandinavia,2010,2064
+44,Stormfront Baltic / Scandinavia,2011,1988
+44,Stormfront Baltic / Scandinavia,2012,1246
+44,Stormfront Baltic / Scandinavia,2013,1641
+44,Stormfront Baltic / Scandinavia,2014,1187
+44,Stormfront Baltic / Scandinavia,2015,1497
+44,Stormfront Baltic / Scandinavia,2016,654
+44,Stormfront Baltic / Scandinavia,2017,799
+44,Stormfront Baltic / Scandinavia,2018,455
+44,Stormfront Baltic / Scandinavia,2019,390
+44,Stormfront Baltic / Scandinavia,2020,371
+44,Stormfront Baltic / Scandinavia,2021,163
+44,Stormfront Baltic / Scandinavia,2022,6
+46,Talk,2001,1063
+46,Talk,2002,6842
+46,Talk,2003,7638
+46,Talk,2004,7522
+46,Talk,2005,12758
+46,Talk,2006,15641
+46,Talk,2007,8014
+46,Talk,2008,5181
+46,Talk,2009,5722
+46,Talk,2010,3012
+46,Talk,2011,3200
+46,Talk,2012,4691
+46,Talk,2013,4028
+46,Talk,2014,3412
+46,Talk,2015,3092
+46,Talk,2016,3213
+46,Talk,2017,2783
+46,Talk,2018,2104
+46,Talk,2019,2149
+46,Talk,2020,1636
+46,Talk,2021,1994
+55,Algemene discussie,2001,681
+55,Algemene discussie,2002,3339
+55,Algemene discussie,2003,3735
+55,Algemene discussie,2004,3785
+55,Algemene discussie,2005,5727
+55,Algemene discussie,2006,3286
+55,Algemene discussie,2007,5715
+55,Algemene discussie,2008,8791
+55,Algemene discussie,2009,4528
+55,Algemene discussie,2010,3540
+55,Algemene discussie,2011,2480
+55,Algemene discussie,2012,1284
+55,Algemene discussie,2013,1392
+55,Algemene discussie,2014,289
+55,Algemene discussie,2015,82
+56,Nieuwsberichten,2001,395
+56,Nieuwsberichten,2002,2698
+56,Nieuwsberichten,2003,5862
+56,Nieuwsberichten,2004,12268
+56,Nieuwsberichten,2005,10265
+56,Nieuwsberichten,2006,7095
+56,Nieuwsberichten,2007,9593
+56,Nieuwsberichten,2008,14101
+56,Nieuwsberichten,2009,10240
+56,Nieuwsberichten,2010,12416
+56,Nieuwsberichten,2011,10228
+56,Nieuwsberichten,2012,5033
+56,Nieuwsberichten,2013,2466
+56,Nieuwsberichten,2014,876
+56,Nieuwsberichten,2015,250
+57,Activisme en Politiek,2001,149
+57,Activisme en Politiek,2002,2072
+57,Activisme en Politiek,2003,3657
+57,Activisme en Politiek,2004,3217
+57,Activisme en Politiek,2005,3230
+57,Activisme en Politiek,2006,3631
+57,Activisme en Politiek,2007,4139
+57,Activisme en Politiek,2008,4803
+57,Activisme en Politiek,2009,3390
+57,Activisme en Politiek,2010,3027
+57,Activisme en Politiek,2011,2228
+57,Activisme en Politiek,2012,1135
+57,Activisme en Politiek,2013,823
+57,Activisme en Politiek,2014,119
+57,Activisme en Politiek,2015,81
+58,"Muziek, film en media",2001,167
+58,"Muziek, film en media",2002,1529
+58,"Muziek, film en media",2003,2288
+58,"Muziek, film en media",2004,3095
+58,"Muziek, film en media",2005,3309
+58,"Muziek, film en media",2006,3068
+58,"Muziek, film en media",2007,2236
+58,"Muziek, film en media",2008,2593
+58,"Muziek, film en media",2009,1848
+58,"Muziek, film en media",2010,1025
+58,"Muziek, film en media",2011,2603
+58,"Muziek, film en media",2012,1245
+58,"Muziek, film en media",2013,321
+58,"Muziek, film en media",2014,76
+58,"Muziek, film en media",2015,3
+59,"Literatuur, Poëzie en Citaten",2001,96
+59,"Literatuur, Poëzie en Citaten",2002,453
+59,"Literatuur, Poëzie en Citaten",2003,702
+59,"Literatuur, Poëzie en Citaten",2004,757
+59,"Literatuur, Poëzie en Citaten",2005,691
+59,"Literatuur, Poëzie en Citaten",2006,459
+59,"Literatuur, Poëzie en Citaten",2007,357
+59,"Literatuur, Poëzie en Citaten",2008,593
+59,"Literatuur, Poëzie en Citaten",2009,405
+59,"Literatuur, Poëzie en Citaten",2010,290
+59,"Literatuur, Poëzie en Citaten",2011,205
+59,"Literatuur, Poëzie en Citaten",2012,154
+59,"Literatuur, Poëzie en Citaten",2013,89
+59,"Literatuur, Poëzie en Citaten",2014,25
+59,"Literatuur, Poëzie en Citaten",2015,21
+61,Guidelines for Posting,2001,1
+63,High Fantasy and the Lord of the Rings,2001,167
+63,High Fantasy and the Lord of the Rings,2002,923
+63,High Fantasy and the Lord of the Rings,2003,1022
+63,High Fantasy and the Lord of the Rings,2004,1640
+63,High Fantasy and the Lord of the Rings,2005,1133
+63,High Fantasy and the Lord of the Rings,2006,726
+63,High Fantasy and the Lord of the Rings,2007,1679
+63,High Fantasy and the Lord of the Rings,2008,1319
+63,High Fantasy and the Lord of the Rings,2009,1486
+63,High Fantasy and the Lord of the Rings,2010,866
+63,High Fantasy and the Lord of the Rings,2011,799
+63,High Fantasy and the Lord of the Rings,2012,641
+63,High Fantasy and the Lord of the Rings,2013,676
+63,High Fantasy and the Lord of the Rings,2014,299
+63,High Fantasy and the Lord of the Rings,2015,117
+63,High Fantasy and the Lord of the Rings,2016,86
+63,High Fantasy and the Lord of the Rings,2017,117
+63,High Fantasy and the Lord of the Rings,2018,40
+63,High Fantasy and the Lord of the Rings,2019,93
+63,High Fantasy and the Lord of the Rings,2020,185
+63,High Fantasy and the Lord of the Rings,2021,110
+67,Stormfront Russia,2002,2096
+67,Stormfront Russia,2003,3769
+67,Stormfront Russia,2004,9014
+67,Stormfront Russia,2005,8943
+67,Stormfront Russia,2006,5723
+67,Stormfront Russia,2007,4934
+67,Stormfront Russia,2008,3368
+67,Stormfront Russia,2009,3983
+67,Stormfront Russia,2010,2126
+67,Stormfront Russia,2011,1336
+67,Stormfront Russia,2012,1202
+67,Stormfront Russia,2013,2830
+67,Stormfront Russia,2014,4160
+67,Stormfront Russia,2015,5110
+67,Stormfront Russia,2016,3297
+67,Stormfront Russia,2017,3661
+67,Stormfront Russia,2018,1933
+67,Stormfront Russia,2019,930
+67,Stormfront Russia,2020,298
+67,Stormfront Russia,2021,488
+67,Stormfront Russia,2022,10
+68,Homemaking,2002,3086
+68,Homemaking,2003,4761
+68,Homemaking,2004,11283
+68,Homemaking,2005,11372
+68,Homemaking,2006,10208
+68,Homemaking,2007,9092
+68,Homemaking,2008,6041
+68,Homemaking,2009,7437
+68,Homemaking,2010,6733
+68,Homemaking,2011,5696
+68,Homemaking,2012,3780
+68,Homemaking,2013,3485
+68,Homemaking,2014,1800
+68,Homemaking,2015,1366
+68,Homemaking,2016,1276
+68,Homemaking,2017,887
+68,Homemaking,2018,627
+68,Homemaking,2019,628
+68,Homemaking,2020,712
+68,Homemaking,2021,389
+69,Stormfront en Français,2001,16
+69,Stormfront en Français,2002,494
+69,Stormfront en Français,2003,1522
+69,Stormfront en Français,2004,3701
+69,Stormfront en Français,2005,6772
+69,Stormfront en Français,2006,7607
+69,Stormfront en Français,2007,7118
+69,Stormfront en Français,2008,9217
+69,Stormfront en Français,2009,11134
+69,Stormfront en Français,2010,22618
+69,Stormfront en Français,2011,15890
+69,Stormfront en Français,2012,11314
+69,Stormfront en Français,2013,6261
+69,Stormfront en Français,2014,4138
+69,Stormfront en Français,2015,2850
+69,Stormfront en Français,2016,2442
+69,Stormfront en Français,2017,2389
+69,Stormfront en Français,2018,1977
+69,Stormfront en Français,2019,1597
+69,Stormfront en Français,2020,717
+69,Stormfront en Français,2021,692
+69,Stormfront en Français,2022,9
+70,Youth,2002,2875
+70,Youth,2003,10226
+70,Youth,2004,12459
+70,Youth,2005,13410
+70,Youth,2006,16138
+70,Youth,2007,23076
+70,Youth,2008,20789
+70,Youth,2009,19650
+70,Youth,2010,8884
+70,Youth,2011,6361
+70,Youth,2012,5896
+70,Youth,2013,5076
+70,Youth,2014,4643
+70,Youth,2015,2460
+70,Youth,2016,1988
+70,Youth,2017,1310
+70,Youth,2018,651
+70,Youth,2019,998
+70,Youth,2020,873
+70,Youth,2021,1156
+72,Science and Technology,2002,4913
+72,Science and Technology,2003,11072
+72,Science and Technology,2004,12465
+72,Science and Technology,2005,12624
+72,Science and Technology,2006,16645
+72,Science and Technology,2007,13492
+72,Science and Technology,2008,13180
+72,Science and Technology,2009,11498
+72,Science and Technology,2010,9217
+72,Science and Technology,2011,7052
+72,Science and Technology,2012,7846
+72,Science and Technology,2013,7685
+72,Science and Technology,2014,5916
+72,Science and Technology,2015,4881
+72,Science and Technology,2016,4464
+72,Science and Technology,2017,4555
+72,Science and Technology,2018,3165
+72,Science and Technology,2019,2106
+72,Science and Technology,2020,1851
+72,Science and Technology,2021,3146
+73,Money Talks,2002,474
+73,Money Talks,2003,1376
+73,Money Talks,2004,2902
+73,Money Talks,2005,4551
+73,Money Talks,2006,7402
+73,Money Talks,2007,7097
+73,Money Talks,2008,6254
+73,Money Talks,2009,12001
+73,Money Talks,2010,6480
+73,Money Talks,2011,4466
+73,Money Talks,2012,2903
+73,Money Talks,2013,3251
+73,Money Talks,2014,2507
+73,Money Talks,2015,2090
+73,Money Talks,2016,1511
+73,Money Talks,2017,960
+73,Money Talks,2018,983
+73,Money Talks,2019,1286
+73,Money Talks,2020,1966
+73,Money Talks,2021,1405
+75,De Zandbak,2001,314
+75,De Zandbak,2002,2424
+75,De Zandbak,2003,6622
+75,De Zandbak,2004,8042
+75,De Zandbak,2005,6352
+75,De Zandbak,2006,5862
+75,De Zandbak,2007,7104
+75,De Zandbak,2008,8462
+75,De Zandbak,2009,7307
+75,De Zandbak,2010,5226
+75,De Zandbak,2011,4920
+75,De Zandbak,2012,3053
+75,De Zandbak,2013,1347
+75,De Zandbak,2014,357
+75,De Zandbak,2015,49
+76,Computers en Internet,2001,36
+76,Computers en Internet,2002,805
+76,Computers en Internet,2003,2299
+76,Computers en Internet,2004,2528
+76,Computers en Internet,2005,1856
+76,Computers en Internet,2006,1169
+76,Computers en Internet,2007,926
+76,Computers en Internet,2008,1085
+76,Computers en Internet,2009,849
+76,Computers en Internet,2010,1076
+76,Computers en Internet,2011,418
+76,Computers en Internet,2012,196
+76,Computers en Internet,2013,79
+76,Computers en Internet,2014,36
+76,Computers en Internet,2015,1
+77,Cultuur en Geschiedenis,2001,32
+77,Cultuur en Geschiedenis,2002,336
+77,Cultuur en Geschiedenis,2003,933
+77,Cultuur en Geschiedenis,2004,1738
+77,Cultuur en Geschiedenis,2005,1472
+77,Cultuur en Geschiedenis,2006,915
+77,Cultuur en Geschiedenis,2007,1479
+77,Cultuur en Geschiedenis,2008,717
+77,Cultuur en Geschiedenis,2009,536
+77,Cultuur en Geschiedenis,2010,519
+77,Cultuur en Geschiedenis,2011,373
+77,Cultuur en Geschiedenis,2012,154
+77,Cultuur en Geschiedenis,2013,248
+77,Cultuur en Geschiedenis,2014,35
+77,Cultuur en Geschiedenis,2015,17
+78,Het Hol van de Leeuw,2001,8
+78,Het Hol van de Leeuw,2002,372
+78,Het Hol van de Leeuw,2003,4245
+78,Het Hol van de Leeuw,2004,4423
+78,Het Hol van de Leeuw,2005,4068
+78,Het Hol van de Leeuw,2006,1472
+78,Het Hol van de Leeuw,2007,1608
+78,Het Hol van de Leeuw,2008,3634
+78,Het Hol van de Leeuw,2009,2353
+78,Het Hol van de Leeuw,2010,1441
+78,Het Hol van de Leeuw,2011,561
+78,Het Hol van de Leeuw,2012,433
+78,Het Hol van de Leeuw,2013,268
+78,Het Hol van de Leeuw,2014,106
+78,Het Hol van de Leeuw,2015,27
+81,The Truth About Martin Luther King,2002,9
+81,The Truth About Martin Luther King,2003,236
+81,The Truth About Martin Luther King,2004,1703
+81,The Truth About Martin Luther King,2005,3150
+81,The Truth About Martin Luther King,2006,6351
+81,The Truth About Martin Luther King,2007,7606
+81,The Truth About Martin Luther King,2008,6877
+81,The Truth About Martin Luther King,2009,3339
+81,The Truth About Martin Luther King,2010,882
+81,The Truth About Martin Luther King,2011,1292
+81,The Truth About Martin Luther King,2012,497
+81,The Truth About Martin Luther King,2013,382
+81,The Truth About Martin Luther King,2014,217
+81,The Truth About Martin Luther King,2015,124
+81,The Truth About Martin Luther King,2016,36
+81,The Truth About Martin Luther King,2017,166
+81,The Truth About Martin Luther King,2018,116
+81,The Truth About Martin Luther King,2019,92
+81,The Truth About Martin Luther King,2020,48
+81,The Truth About Martin Luther King,2021,31
+87,Announcements,2004,585
+87,Announcements,2005,1279
+87,Announcements,2006,721
+87,Announcements,2007,713
+87,Announcements,2008,492
+87,Announcements,2009,629
+87,Announcements,2010,1327
+87,Announcements,2011,1530
+87,Announcements,2012,1220
+87,Announcements,2013,524
+87,Announcements,2014,282
+87,Announcements,2015,318
+87,Announcements,2016,168
+87,Announcements,2017,437
+87,Announcements,2018,398
+87,Announcements,2019,209
+87,Announcements,2020,316
+87,Announcements,2021,217
+89,General Questions and Comments,2002,8
+89,General Questions and Comments,2003,172
+89,General Questions and Comments,2004,13594
+89,General Questions and Comments,2005,18057
+89,General Questions and Comments,2006,20309
+89,General Questions and Comments,2007,19418
+89,General Questions and Comments,2008,22349
+89,General Questions and Comments,2009,23905
+89,General Questions and Comments,2010,19137
+89,General Questions and Comments,2011,21600
+89,General Questions and Comments,2012,13990
+89,General Questions and Comments,2013,24043
+89,General Questions and Comments,2014,20247
+89,General Questions and Comments,2015,15659
+89,General Questions and Comments,2016,9441
+89,General Questions and Comments,2017,6837
+89,General Questions and Comments,2018,7822
+89,General Questions and Comments,2019,9747
+89,General Questions and Comments,2020,13213
+89,General Questions and Comments,2021,10079
+90,UK Newslinks,2003,253
+90,UK Newslinks,2004,20903
+90,UK Newslinks,2005,32305
+90,UK Newslinks,2006,45648
+90,UK Newslinks,2007,53958
+90,UK Newslinks,2008,39477
+90,UK Newslinks,2009,41378
+90,UK Newslinks,2010,33662
+90,UK Newslinks,2011,34733
+90,UK Newslinks,2012,32190
+90,UK Newslinks,2013,32086
+90,UK Newslinks,2014,23542
+90,UK Newslinks,2015,23448
+90,UK Newslinks,2016,28387
+90,UK Newslinks,2017,31109
+90,UK Newslinks,2018,16799
+90,UK Newslinks,2019,12665
+90,UK Newslinks,2020,11221
+90,UK Newslinks,2021,4883
+90,UK Newslinks,2022,110
+91,Politics and Activism,2002,75
+91,Politics and Activism,2003,156
+91,Politics and Activism,2004,16297
+91,Politics and Activism,2005,12971
+91,Politics and Activism,2006,24463
+91,Politics and Activism,2007,31475
+91,Politics and Activism,2008,38609
+91,Politics and Activism,2009,18583
+91,Politics and Activism,2010,13542
+91,Politics and Activism,2011,8386
+91,Politics and Activism,2012,6966
+91,Politics and Activism,2013,5665
+91,Politics and Activism,2014,10486
+91,Politics and Activism,2015,8317
+91,Politics and Activism,2016,7237
+91,Politics and Activism,2017,3092
+91,Politics and Activism,2018,824
+91,Politics and Activism,2019,1012
+91,Politics and Activism,2020,909
+91,Politics and Activism,2021,612
+91,Politics and Activism,2022,11
+92,General Discussion,2001,547
+92,General Discussion,2002,3825
+92,General Discussion,2003,31401
+92,General Discussion,2004,15659
+92,General Discussion,2005,21113
+92,General Discussion,2006,33061
+92,General Discussion,2007,32721
+92,General Discussion,2008,25488
+92,General Discussion,2009,12565
+92,General Discussion,2010,9608
+92,General Discussion,2011,7985
+92,General Discussion,2012,7197
+92,General Discussion,2013,5415
+92,General Discussion,2014,3387
+92,General Discussion,2015,2970
+92,General Discussion,2016,2653
+92,General Discussion,2017,2385
+92,General Discussion,2018,874
+92,General Discussion,2019,894
+92,General Discussion,2020,703
+92,General Discussion,2021,130
+93,Round Table,2001,7
+93,Round Table,2002,1
+93,Round Table,2003,212
+93,Round Table,2004,6651
+93,Round Table,2005,8281
+93,Round Table,2006,11378
+93,Round Table,2007,11713
+93,Round Table,2008,10500
+93,Round Table,2009,3811
+93,Round Table,2010,2235
+93,Round Table,2011,2047
+93,Round Table,2012,1918
+93,Round Table,2013,1330
+93,Round Table,2014,973
+93,Round Table,2015,541
+93,Round Table,2016,355
+93,Round Table,2017,425
+93,Round Table,2018,236
+93,Round Table,2019,172
+93,Round Table,2020,91
+93,Round Table,2021,29
+94,Culture and History,2003,2
+94,Culture and History,2004,4399
+94,Culture and History,2005,4223
+94,Culture and History,2006,4854
+94,Culture and History,2007,3609
+94,Culture and History,2008,2844
+94,Culture and History,2009,2575
+94,Culture and History,2010,2041
+94,Culture and History,2011,1636
+94,Culture and History,2012,1942
+94,Culture and History,2013,1606
+94,Culture and History,2014,1470
+94,Culture and History,2015,1120
+94,Culture and History,2016,1315
+94,Culture and History,2017,841
+94,Culture and History,2018,306
+94,Culture and History,2019,302
+94,Culture and History,2020,298
+94,Culture and History,2021,183
+94,Culture and History,2022,2
+95,Stormfront Europe,2001,5
+95,Stormfront Europe,2003,32
+95,Stormfront Europe,2005,947
+95,Stormfront Europe,2006,3206
+95,Stormfront Europe,2007,3833
+95,Stormfront Europe,2008,4270
+95,Stormfront Europe,2009,8215
+95,Stormfront Europe,2010,4461
+95,Stormfront Europe,2011,3536
+95,Stormfront Europe,2012,5440
+95,Stormfront Europe,2013,5261
+95,Stormfront Europe,2014,5831
+95,Stormfront Europe,2015,3090
+95,Stormfront Europe,2016,3648
+95,Stormfront Europe,2017,2415
+95,Stormfront Europe,2018,1852
+95,Stormfront Europe,2019,827
+95,Stormfront Europe,2020,723
+95,Stormfront Europe,2021,190
+95,Stormfront Europe,2022,5
+96,Homesteading and Hobby Farming,2004,878
+96,Homesteading and Hobby Farming,2005,965
+96,Homesteading and Hobby Farming,2006,768
+96,Homesteading and Hobby Farming,2007,789
+96,Homesteading and Hobby Farming,2008,876
+96,Homesteading and Hobby Farming,2009,1273
+96,Homesteading and Hobby Farming,2010,301
+96,Homesteading and Hobby Farming,2011,529
+96,Homesteading and Hobby Farming,2012,349
+96,Homesteading and Hobby Farming,2013,247
+96,Homesteading and Hobby Farming,2014,181
+96,Homesteading and Hobby Farming,2015,111
+96,Homesteading and Hobby Farming,2016,108
+96,Homesteading and Hobby Farming,2017,91
+96,Homesteading and Hobby Farming,2018,25
+96,Homesteading and Hobby Farming,2019,46
+96,Homesteading and Hobby Farming,2020,50
+96,Homesteading and Hobby Farming,2021,13
+97,Dating Advice,2002,24
+97,Dating Advice,2003,83
+97,Dating Advice,2004,8172
+97,Dating Advice,2005,7236
+97,Dating Advice,2006,6647
+97,Dating Advice,2007,5585
+97,Dating Advice,2008,5327
+97,Dating Advice,2009,4595
+97,Dating Advice,2010,2955
+97,Dating Advice,2011,2863
+97,Dating Advice,2012,2828
+97,Dating Advice,2013,3099
+97,Dating Advice,2014,3326
+97,Dating Advice,2015,2392
+97,Dating Advice,2016,2553
+97,Dating Advice,2017,1205
+97,Dating Advice,2018,580
+97,Dating Advice,2019,526
+97,Dating Advice,2020,398
+97,Dating Advice,2021,163
+101,Movie Reviews,2001,56
+101,Movie Reviews,2002,253
+101,Movie Reviews,2003,713
+101,Movie Reviews,2004,2582
+101,Movie Reviews,2005,3913
+101,Movie Reviews,2006,2926
+101,Movie Reviews,2007,3624
+101,Movie Reviews,2008,2601
+101,Movie Reviews,2009,3673
+101,Movie Reviews,2010,2438
+101,Movie Reviews,2011,2801
+101,Movie Reviews,2012,1851
+101,Movie Reviews,2013,1629
+101,Movie Reviews,2014,937
+101,Movie Reviews,2015,709
+101,Movie Reviews,2016,607
+101,Movie Reviews,2017,484
+101,Movie Reviews,2018,339
+101,Movie Reviews,2019,377
+101,Movie Reviews,2020,242
+101,Movie Reviews,2021,369
+112,Revisionisme,2002,16
+112,Revisionisme,2003,181
+112,Revisionisme,2004,217
+112,Revisionisme,2005,548
+112,Revisionisme,2006,794
+112,Revisionisme,2007,337
+112,Revisionisme,2008,627
+112,Revisionisme,2009,1287
+112,Revisionisme,2010,382
+112,Revisionisme,2011,473
+112,Revisionisme,2012,261
+112,Revisionisme,2013,108
+112,Revisionisme,2014,31
+112,Revisionisme,2015,6
+113,SA General Forum,2001,144
+113,SA General Forum,2002,2449
+113,SA General Forum,2003,1555
+113,SA General Forum,2004,5697
+113,SA General Forum,2005,10038
+113,SA General Forum,2006,3891
+113,SA General Forum,2007,3023
+113,SA General Forum,2008,3278
+113,SA General Forum,2009,3712
+113,SA General Forum,2010,3604
+113,SA General Forum,2011,2832
+113,SA General Forum,2012,3156
+113,SA General Forum,2013,2025
+113,SA General Forum,2014,946
+113,SA General Forum,2015,264
+113,SA General Forum,2016,144
+113,SA General Forum,2017,139
+113,SA General Forum,2018,144
+113,SA General Forum,2019,246
+113,SA General Forum,2020,122
+113,SA General Forum,2021,34
+113,SA General Forum,2022,5
+114,SA Teologie,2004,469
+114,SA Teologie,2005,1830
+114,SA Teologie,2006,1676
+114,SA Teologie,2007,267
+114,SA Teologie,2008,348
+114,SA Teologie,2009,1193
+114,SA Teologie,2010,927
+114,SA Teologie,2011,282
+114,SA Teologie,2012,1948
+114,SA Teologie,2013,3
+115,Suid Afrikaanse Nuus en Politiek,2004,132
+115,Suid Afrikaanse Nuus en Politiek,2005,1802
+115,Suid Afrikaanse Nuus en Politiek,2006,3911
+115,Suid Afrikaanse Nuus en Politiek,2007,3684
+115,Suid Afrikaanse Nuus en Politiek,2008,2721
+115,Suid Afrikaanse Nuus en Politiek,2009,2342
+115,Suid Afrikaanse Nuus en Politiek,2010,1951
+115,Suid Afrikaanse Nuus en Politiek,2011,186
+115,Suid Afrikaanse Nuus en Politiek,2012,733
+115,Suid Afrikaanse Nuus en Politiek,2013,519
+115,Suid Afrikaanse Nuus en Politiek,2014,263
+115,Suid Afrikaanse Nuus en Politiek,2015,102
+115,Suid Afrikaanse Nuus en Politiek,2016,95
+115,Suid Afrikaanse Nuus en Politiek,2017,75
+115,Suid Afrikaanse Nuus en Politiek,2018,190
+115,Suid Afrikaanse Nuus en Politiek,2019,99
+115,Suid Afrikaanse Nuus en Politiek,2020,28
+115,Suid Afrikaanse Nuus en Politiek,2021,17
+116,General Down Under Discussion,2001,202
+116,General Down Under Discussion,2002,2559
+116,General Down Under Discussion,2003,2425
+116,General Down Under Discussion,2004,3802
+116,General Down Under Discussion,2005,9925
+116,General Down Under Discussion,2006,15170
+116,General Down Under Discussion,2007,10678
+116,General Down Under Discussion,2008,7156
+116,General Down Under Discussion,2009,5806
+116,General Down Under Discussion,2010,3981
+116,General Down Under Discussion,2011,4783
+116,General Down Under Discussion,2012,2697
+116,General Down Under Discussion,2013,2617
+116,General Down Under Discussion,2014,1692
+116,General Down Under Discussion,2015,1911
+116,General Down Under Discussion,2016,574
+116,General Down Under Discussion,2017,186
+116,General Down Under Discussion,2018,113
+116,General Down Under Discussion,2019,145
+116,General Down Under Discussion,2020,85
+116,General Down Under Discussion,2021,74
+116,General Down Under Discussion,2022,5
+117,Down Under Newslinks,2001,39
+117,Down Under Newslinks,2002,1040
+117,Down Under Newslinks,2003,2668
+117,Down Under Newslinks,2004,5581
+117,Down Under Newslinks,2005,7721
+117,Down Under Newslinks,2006,15114
+117,Down Under Newslinks,2007,10345
+117,Down Under Newslinks,2008,6373
+117,Down Under Newslinks,2009,6611
+117,Down Under Newslinks,2010,7505
+117,Down Under Newslinks,2011,4735
+117,Down Under Newslinks,2012,4289
+117,Down Under Newslinks,2013,4439
+117,Down Under Newslinks,2014,3024
+117,Down Under Newslinks,2015,1582
+117,Down Under Newslinks,2016,332
+117,Down Under Newslinks,2017,218
+117,Down Under Newslinks,2018,324
+117,Down Under Newslinks,2019,382
+117,Down Under Newslinks,2020,276
+117,Down Under Newslinks,2021,370
+118,Politics & Activism in Down Under,2001,32
+118,Politics & Activism in Down Under,2002,251
+118,Politics & Activism in Down Under,2003,397
+118,Politics & Activism in Down Under,2004,1732
+118,Politics & Activism in Down Under,2005,5375
+118,Politics & Activism in Down Under,2006,8152
+118,Politics & Activism in Down Under,2007,6064
+118,Politics & Activism in Down Under,2008,3323
+118,Politics & Activism in Down Under,2009,2010
+118,Politics & Activism in Down Under,2010,1501
+118,Politics & Activism in Down Under,2011,1226
+118,Politics & Activism in Down Under,2012,713
+118,Politics & Activism in Down Under,2013,447
+118,Politics & Activism in Down Under,2014,718
+118,Politics & Activism in Down Under,2015,280
+118,Politics & Activism in Down Under,2016,80
+118,Politics & Activism in Down Under,2017,75
+118,Politics & Activism in Down Under,2018,13
+118,Politics & Activism in Down Under,2019,96
+118,Politics & Activism in Down Under,2020,21
+118,Politics & Activism in Down Under,2021,80
+120,Trades and Skills,2004,60
+120,Trades and Skills,2005,644
+120,Trades and Skills,2006,675
+120,Trades and Skills,2007,508
+120,Trades and Skills,2008,385
+120,Trades and Skills,2009,973
+120,Trades and Skills,2010,2508
+120,Trades and Skills,2011,1878
+120,Trades and Skills,2012,1509
+120,Trades and Skills,2013,2107
+120,Trades and Skills,2014,1027
+120,Trades and Skills,2015,846
+120,Trades and Skills,2016,837
+120,Trades and Skills,2017,528
+120,Trades and Skills,2018,396
+120,Trades and Skills,2019,584
+120,Trades and Skills,2020,303
+120,Trades and Skills,2021,271
+121,Вести,2001,4
+121,Вести,2002,12
+121,Вести,2003,522
+121,Вести,2004,2030
+121,Вести,2005,3980
+121,Вести,2006,3838
+121,Вести,2007,4794
+121,Вести,2008,3710
+121,Вести,2009,1936
+121,Вести,2010,3445
+121,Вести,2011,8265
+121,Вести,2012,6890
+121,Вести,2013,2386
+121,Вести,2014,3952
+121,Вести,2015,3005
+121,Вести,2016,1732
+121,Вести,2017,1150
+121,Вести,2018,1113
+121,Вести,2019,395
+121,Вести,2020,242
+121,Вести,2021,31
+122,Општа дискусија,2001,41
+122,Општа дискусија,2002,714
+122,Општа дискусија,2003,2911
+122,Општа дискусија,2004,3918
+122,Општа дискусија,2005,5054
+122,Општа дискусија,2006,7662
+122,Општа дискусија,2007,8470
+122,Општа дискусија,2008,2379
+122,Општа дискусија,2009,2069
+122,Општа дискусија,2010,2287
+122,Општа дискусија,2011,5864
+122,Општа дискусија,2012,5182
+122,Општа дискусија,2013,2547
+122,Општа дискусија,2014,2463
+122,Општа дискусија,2015,1370
+122,Општа дискусија,2016,1121
+122,Општа дискусија,2017,814
+122,Општа дискусија,2018,564
+122,Општа дискусија,2019,366
+122,Општа дискусија,2020,510
+122,Општа дискусија,2021,232
+122,Општа дискусија,2022,2
+123,Историја и култу,2001,22
+123,Историја и култу,2002,345
+123,Историја и култу,2003,811
+123,Историја и култу,2004,518
+123,Историја и култу,2005,1555
+123,Историја и култу,2006,2745
+123,Историја и култу,2007,2648
+123,Историја и култу,2008,827
+123,Историја и култу,2009,1073
+123,Историја и култу,2010,1028
+123,Историја и култу,2011,1090
+123,Историја и култу,2012,1462
+123,Историја и култу,2013,839
+123,Историја и култу,2014,557
+123,Историја и култу,2015,427
+123,Историја и култу,2016,350
+123,Историја и култу,2017,233
+123,Историја и култу,2018,280
+123,Историја и култу,2019,487
+123,Историја и култу,2020,160
+123,Историја и култу,2021,48
+123,Историја и култу,2022,5
+124,Активизам,2004,85
+124,Активизам,2005,478
+124,Активизам,2006,297
+124,Активизам,2007,970
+124,Активизам,2008,582
+124,Активизам,2009,228
+124,Активизам,2010,455
+124,Активизам,2011,694
+124,Активизам,2012,879
+124,Активизам,2013,314
+124,Активизам,2014,175
+124,Активизам,2015,142
+124,Активизам,2016,116
+124,Активизам,2017,53
+124,Активизам,2018,51
+124,Активизам,2019,22
+124,Активизам,2020,13
+124,Активизам,2021,8
+125,Сваштара,2001,10
+125,Сваштара,2002,111
+125,Сваштара,2003,296
+125,Сваштара,2004,1458
+125,Сваштара,2005,5038
+125,Сваштара,2006,6370
+125,Сваштара,2007,4419
+125,Сваштара,2008,577
+125,Сваштара,2009,845
+125,Сваштара,2010,1416
+125,Сваштара,2011,3066
+125,Сваштара,2012,3529
+125,Сваштара,2013,1894
+125,Сваштара,2014,1643
+125,Сваштара,2015,1292
+125,Сваштара,2016,910
+125,Сваштара,2017,559
+125,Сваштара,2018,423
+125,Сваштара,2019,155
+125,Сваштара,2020,56
+125,Сваштара,2021,14
+125,Сваштара,2022,1
+127,Женски кутак,2003,31
+127,Женски кутак,2004,48
+127,Женски кутак,2005,484
+127,Женски кутак,2006,838
+127,Женски кутак,2007,424
+127,Женски кутак,2008,92
+127,Женски кутак,2009,407
+127,Женски кутак,2010,153
+127,Женски кутак,2011,162
+127,Женски кутак,2012,220
+127,Женски кутак,2013,101
+127,Женски кутак,2014,42
+127,Женски кутак,2015,50
+127,Женски кутак,2016,60
+127,Женски кутак,2017,3
+127,Женски кутак,2018,12
+127,Женски кутак,2019,3
+127,Женски кутак,2021,1
+128,European Discussion,2002,5
+128,European Discussion,2003,3
+128,European Discussion,2004,2312
+128,European Discussion,2005,4667
+128,European Discussion,2006,4907
+128,European Discussion,2007,4613
+128,European Discussion,2008,3146
+128,European Discussion,2009,7505
+128,European Discussion,2010,5054
+128,European Discussion,2011,3376
+128,European Discussion,2012,2449
+128,European Discussion,2013,3199
+128,European Discussion,2014,1173
+128,European Discussion,2015,1315
+128,European Discussion,2016,758
+128,European Discussion,2017,308
+128,European Discussion,2018,1103
+128,European Discussion,2019,308
+128,European Discussion,2020,87
+128,European Discussion,2021,67
+129,European News,2004,5814
+129,European News,2005,5906
+129,European News,2006,3291
+129,European News,2007,2006
+129,European News,2008,1987
+129,European News,2009,2169
+129,European News,2010,1360
+129,European News,2011,1684
+129,European News,2012,1356
+129,European News,2013,1239
+129,European News,2014,941
+129,European News,2015,476
+129,European News,2016,426
+129,European News,2017,630
+129,European News,2018,557
+129,European News,2019,525
+129,European News,2020,409
+129,European News,2021,362
+129,European News,2022,4
+130,Culture and History of Europe,2002,25
+130,Culture and History of Europe,2003,57
+130,Culture and History of Europe,2004,1281
+130,Culture and History of Europe,2005,2860
+130,Culture and History of Europe,2006,3502
+130,Culture and History of Europe,2007,2163
+130,Culture and History of Europe,2008,916
+130,Culture and History of Europe,2009,2083
+130,Culture and History of Europe,2010,6771
+130,Culture and History of Europe,2011,3190
+130,Culture and History of Europe,2012,1547
+130,Culture and History of Europe,2013,1106
+130,Culture and History of Europe,2014,769
+130,Culture and History of Europe,2015,475
+130,Culture and History of Europe,2016,222
+130,Culture and History of Europe,2017,97
+130,Culture and History of Europe,2018,104
+130,Culture and History of Europe,2019,91
+130,Culture and History of Europe,2020,68
+130,Culture and History of Europe,2021,24
+131,Activism and Politics in Europe,2004,549
+131,Activism and Politics in Europe,2005,1131
+131,Activism and Politics in Europe,2006,871
+131,Activism and Politics in Europe,2007,1192
+131,Activism and Politics in Europe,2008,327
+131,Activism and Politics in Europe,2009,728
+131,Activism and Politics in Europe,2010,458
+131,Activism and Politics in Europe,2011,154
+131,Activism and Politics in Europe,2012,987
+131,Activism and Politics in Europe,2013,756
+131,Activism and Politics in Europe,2014,193
+131,Activism and Politics in Europe,2015,565
+131,Activism and Politics in Europe,2016,245
+131,Activism and Politics in Europe,2017,53
+131,Activism and Politics in Europe,2018,71
+131,Activism and Politics in Europe,2019,91
+131,Activism and Politics in Europe,2020,39
+131,Activism and Politics in Europe,2021,7
+132,The Bar,2004,1496
+132,The Bar,2005,1947
+132,The Bar,2006,1601
+132,The Bar,2007,1092
+132,The Bar,2008,541
+132,The Bar,2009,997
+132,The Bar,2010,1029
+132,The Bar,2011,667
+132,The Bar,2012,1047
+132,The Bar,2013,299
+132,The Bar,2014,183
+132,The Bar,2015,184
+132,The Bar,2016,95
+132,The Bar,2017,72
+132,The Bar,2018,20
+132,The Bar,2019,26
+132,The Bar,2020,19
+132,The Bar,2021,11
+132,The Bar,2022,1
+133,Мултимедија,2003,1
+133,Мултимедија,2004,8
+133,Мултимедија,2005,414
+133,Мултимедија,2006,675
+133,Мултимедија,2007,914
+133,Мултимедија,2008,380
+133,Мултимедија,2009,399
+133,Мултимедија,2010,695
+133,Мултимедија,2011,1290
+133,Мултимедија,2012,1216
+133,Мултимедија,2013,623
+133,Мултимедија,2014,475
+133,Мултимедија,2015,306
+133,Мултимедија,2016,302
+133,Мултимедија,2017,207
+133,Мултимедија,2018,260
+133,Мултимедија,2019,94
+133,Мултимедија,2020,47
+133,Мултимедија,2021,19
+133,Мултимедија,2022,3
+136,Canadian General Discussion,2001,165
+136,Canadian General Discussion,2002,2735
+136,Canadian General Discussion,2003,6584
+136,Canadian General Discussion,2004,13294
+136,Canadian General Discussion,2005,11927
+136,Canadian General Discussion,2006,10647
+136,Canadian General Discussion,2007,9444
+136,Canadian General Discussion,2008,5439
+136,Canadian General Discussion,2009,5187
+136,Canadian General Discussion,2010,3961
+136,Canadian General Discussion,2011,2848
+136,Canadian General Discussion,2012,1838
+136,Canadian General Discussion,2013,875
+136,Canadian General Discussion,2014,960
+136,Canadian General Discussion,2015,1033
+136,Canadian General Discussion,2016,593
+136,Canadian General Discussion,2017,444
+136,Canadian General Discussion,2018,444
+136,Canadian General Discussion,2019,672
+136,Canadian General Discussion,2020,736
+136,Canadian General Discussion,2021,309
+136,Canadian General Discussion,2022,4
+137,Canadian News,2002,2
+137,Canadian News,2003,8
+137,Canadian News,2004,84
+137,Canadian News,2005,2814
+137,Canadian News,2006,3503
+137,Canadian News,2007,3318
+137,Canadian News,2008,2136
+137,Canadian News,2009,3193
+137,Canadian News,2010,2879
+137,Canadian News,2011,1445
+137,Canadian News,2012,1528
+137,Canadian News,2013,1564
+137,Canadian News,2014,1566
+137,Canadian News,2015,2692
+137,Canadian News,2016,1581
+137,Canadian News,2017,2083
+137,Canadian News,2018,2173
+137,Canadian News,2019,3835
+137,Canadian News,2020,3591
+137,Canadian News,2021,977
+137,Canadian News,2022,54
+138,Canadian Politics and Activism,2004,31
+138,Canadian Politics and Activism,2005,1658
+138,Canadian Politics and Activism,2006,1767
+138,Canadian Politics and Activism,2007,1499
+138,Canadian Politics and Activism,2008,678
+138,Canadian Politics and Activism,2009,1022
+138,Canadian Politics and Activism,2010,844
+138,Canadian Politics and Activism,2011,593
+138,Canadian Politics and Activism,2012,301
+138,Canadian Politics and Activism,2013,262
+138,Canadian Politics and Activism,2014,390
+138,Canadian Politics and Activism,2015,413
+138,Canadian Politics and Activism,2016,274
+138,Canadian Politics and Activism,2017,487
+138,Canadian Politics and Activism,2018,231
+138,Canadian Politics and Activism,2019,403
+138,Canadian Politics and Activism,2020,244
+138,Canadian Politics and Activism,2021,195
+138,Canadian Politics and Activism,2022,3
+143,Classified Ads,2001,2
+143,Classified Ads,2006,1911
+143,Classified Ads,2007,2702
+143,Classified Ads,2008,2983
+143,Classified Ads,2009,3256
+143,Classified Ads,2010,2060
+143,Classified Ads,2011,1682
+143,Classified Ads,2012,1347
+143,Classified Ads,2013,1670
+143,Classified Ads,2014,1353
+143,Classified Ads,2015,822
+143,Classified Ads,2016,654
+143,Classified Ads,2017,456
+143,Classified Ads,2018,286
+143,Classified Ads,2019,423
+143,Classified Ads,2020,270
+143,Classified Ads,2021,211
+145,Musicians,2006,1353
+145,Musicians,2007,1746
+145,Musicians,2008,1246
+145,Musicians,2009,665
+145,Musicians,2010,776
+145,Musicians,2011,978
+145,Musicians,2012,812
+145,Musicians,2013,594
+145,Musicians,2014,320
+145,Musicians,2015,339
+145,Musicians,2016,178
+145,Musicians,2017,501
+145,Musicians,2018,699
+145,Musicians,2019,108
+145,Musicians,2020,110
+145,Musicians,2021,242
+147,Stormfront en Español y Portugués,2001,7
+147,Stormfront en Español y Portugués,2002,99
+147,Stormfront en Español y Portugués,2003,261
+147,Stormfront en Español y Portugués,2004,138
+147,Stormfront en Español y Portugués,2005,362
+147,Stormfront en Español y Portugués,2006,7634
+147,Stormfront en Español y Portugués,2007,10339
+147,Stormfront en Español y Portugués,2008,5615
+147,Stormfront en Español y Portugués,2009,4165
+147,Stormfront en Español y Portugués,2010,5065
+147,Stormfront en Español y Portugués,2011,4348
+147,Stormfront en Español y Portugués,2012,13241
+147,Stormfront en Español y Portugués,2013,13092
+147,Stormfront en Español y Portugués,2014,4184
+147,Stormfront en Español y Portugués,2015,1182
+147,Stormfront en Español y Portugués,2016,1927
+147,Stormfront en Español y Portugués,2017,4001
+147,Stormfront en Español y Portugués,2018,2048
+147,Stormfront en Español y Portugués,2019,291
+147,Stormfront en Español y Portugués,2020,426
+147,Stormfront en Español y Portugués,2021,101
+147,Stormfront en Español y Portugués,2022,1
+148,Stormfront Italia,2005,1
+148,Stormfront Italia,2006,147
+148,Stormfront Italia,2007,398
+148,Stormfront Italia,2008,903
+148,Stormfront Italia,2009,1210
+148,Stormfront Italia,2010,5331
+148,Stormfront Italia,2011,3890
+148,Stormfront Italia,2012,2800
+148,Stormfront Italia,2013,549
+148,Stormfront Italia,2014,456
+148,Stormfront Italia,2015,485
+148,Stormfront Italia,2016,281
+148,Stormfront Italia,2017,202
+148,Stormfront Italia,2018,149
+148,Stormfront Italia,2019,28
+148,Stormfront Italia,2020,25
+148,Stormfront Italia,2021,5
+151,España,2001,16
+151,España,2002,567
+151,España,2003,514
+151,España,2004,704
+151,España,2005,1465
+151,España,2006,3155
+151,España,2007,2875
+151,España,2008,2032
+151,España,2009,3633
+151,España,2010,6640
+151,España,2011,6886
+151,España,2012,5540
+151,España,2013,5590
+151,España,2014,1987
+151,España,2015,386
+151,España,2016,315
+151,España,2017,383
+151,España,2018,783
+151,España,2019,218
+151,España,2020,74
+151,España,2021,107
+152,Debt and Money Management,2006,220
+152,Debt and Money Management,2007,811
+152,Debt and Money Management,2008,522
+152,Debt and Money Management,2009,629
+152,Debt and Money Management,2010,311
+152,Debt and Money Management,2011,127
+152,Debt and Money Management,2012,203
+152,Debt and Money Management,2013,263
+152,Debt and Money Management,2014,231
+152,Debt and Money Management,2015,132
+152,Debt and Money Management,2016,67
+152,Debt and Money Management,2017,21
+152,Debt and Money Management,2018,79
+152,Debt and Money Management,2019,27
+152,Debt and Money Management,2020,25
+152,Debt and Money Management,2021,42
+153,Startups: Stormfront's Small Business Administration,2003,1
+153,Startups: Stormfront's Small Business Administration,2007,251
+153,Startups: Stormfront's Small Business Administration,2008,432
+153,Startups: Stormfront's Small Business Administration,2009,522
+153,Startups: Stormfront's Small Business Administration,2010,251
+153,Startups: Stormfront's Small Business Administration,2011,207
+153,Startups: Stormfront's Small Business Administration,2012,155
+153,Startups: Stormfront's Small Business Administration,2013,220
+153,Startups: Stormfront's Small Business Administration,2014,40
+153,Startups: Stormfront's Small Business Administration,2015,43
+153,Startups: Stormfront's Small Business Administration,2016,72
+153,Startups: Stormfront's Small Business Administration,2017,76
+153,Startups: Stormfront's Small Business Administration,2018,32
+153,Startups: Stormfront's Small Business Administration,2019,18
+153,Startups: Stormfront's Small Business Administration,2020,24
+153,Startups: Stormfront's Small Business Administration,2021,29
+156,Stormfront Croatia,2007,126
+156,Stormfront Croatia,2008,597
+156,Stormfront Croatia,2009,1082
+156,Stormfront Croatia,2010,124
+156,Stormfront Croatia,2011,417
+156,Stormfront Croatia,2012,109
+156,Stormfront Croatia,2013,283
+156,Stormfront Croatia,2014,814
+156,Stormfront Croatia,2015,319
+156,Stormfront Croatia,2016,72
+156,Stormfront Croatia,2017,84
+156,Stormfront Croatia,2018,14
+156,Stormfront Croatia,2019,1
+156,Stormfront Croatia,2020,4
+156,Stormfront Croatia,2021,12
+158,Stormfront Hungary,2004,1
+158,Stormfront Hungary,2005,11
+158,Stormfront Hungary,2006,42
+158,Stormfront Hungary,2007,1098
+158,Stormfront Hungary,2008,404
+158,Stormfront Hungary,2009,470
+158,Stormfront Hungary,2010,382
+158,Stormfront Hungary,2011,68
+158,Stormfront Hungary,2012,484
+158,Stormfront Hungary,2013,110
+158,Stormfront Hungary,2014,48
+158,Stormfront Hungary,2015,61
+158,Stormfront Hungary,2016,36
+158,Stormfront Hungary,2017,34
+158,Stormfront Hungary,2018,15
+158,Stormfront Hungary,2019,26
+158,Stormfront Hungary,2020,51
+158,Stormfront Hungary,2021,13
+159,Hirek Magyarorszagrol,2006,34
+159,Hirek Magyarorszagrol,2007,78
+159,Hirek Magyarorszagrol,2008,254
+159,Hirek Magyarorszagrol,2009,620
+159,Hirek Magyarorszagrol,2010,688
+159,Hirek Magyarorszagrol,2011,156
+159,Hirek Magyarorszagrol,2012,449
+159,Hirek Magyarorszagrol,2013,405
+159,Hirek Magyarorszagrol,2014,155
+159,Hirek Magyarorszagrol,2015,385
+159,Hirek Magyarorszagrol,2016,25
+159,Hirek Magyarorszagrol,2017,34
+159,Hirek Magyarorszagrol,2018,28
+159,Hirek Magyarorszagrol,2019,17
+159,Hirek Magyarorszagrol,2020,11
+159,Hirek Magyarorszagrol,2021,4
+160,Politika es Aktivizmus,2007,48
+160,Politika es Aktivizmus,2008,80
+160,Politika es Aktivizmus,2009,281
+160,Politika es Aktivizmus,2010,630
+160,Politika es Aktivizmus,2011,208
+160,Politika es Aktivizmus,2012,84
+160,Politika es Aktivizmus,2013,215
+160,Politika es Aktivizmus,2014,50
+160,Politika es Aktivizmus,2015,5
+160,Politika es Aktivizmus,2016,6
+161,Kultura es Tortenelem,2007,40
+161,Kultura es Tortenelem,2008,159
+161,Kultura es Tortenelem,2009,108
+161,Kultura es Tortenelem,2010,50
+161,Kultura es Tortenelem,2011,11
+161,Kultura es Tortenelem,2012,25
+161,Kultura es Tortenelem,2013,15
+161,Kultura es Tortenelem,2014,2
+161,Kultura es Tortenelem,2015,4
+161,Kultura es Tortenelem,2016,2
+161,Kultura es Tortenelem,2017,3
+161,Kultura es Tortenelem,2018,9
+161,Kultura es Tortenelem,2019,2
+161,Kultura es Tortenelem,2020,7
+161,Kultura es Tortenelem,2021,3
+162,"October 23, 1956 – A Forradalom",2006,18
+162,"October 23, 1956 – A Forradalom",2007,2
+162,"October 23, 1956 – A Forradalom",2008,23
+162,"October 23, 1956 – A Forradalom",2009,17
+162,"October 23, 1956 – A Forradalom",2010,11
+162,"October 23, 1956 – A Forradalom",2011,4
+162,"October 23, 1956 – A Forradalom",2012,10
+162,"October 23, 1956 – A Forradalom",2013,5
+162,"October 23, 1956 – A Forradalom",2021,1
+163,Altalanos Temak,2007,10
+163,Altalanos Temak,2008,37
+163,Altalanos Temak,2009,90
+163,Altalanos Temak,2010,83
+163,Altalanos Temak,2011,16
+163,Altalanos Temak,2012,3
+163,Altalanos Temak,2013,5
+163,Altalanos Temak,2015,5
+163,Altalanos Temak,2020,1
+164,Noi Sarok,2007,1
+164,Noi Sarok,2008,4
+164,Noi Sarok,2009,8
+164,Noi Sarok,2010,2
+165,A Judeo-Bolsevizmus Tortenelem,2007,21
+165,A Judeo-Bolsevizmus Tortenelem,2008,19
+165,A Judeo-Bolsevizmus Tortenelem,2009,122
+165,A Judeo-Bolsevizmus Tortenelem,2010,54
+165,A Judeo-Bolsevizmus Tortenelem,2011,1
+165,A Judeo-Bolsevizmus Tortenelem,2012,2
+165,A Judeo-Bolsevizmus Tortenelem,2013,14
+165,A Judeo-Bolsevizmus Tortenelem,2014,2
+165,A Judeo-Bolsevizmus Tortenelem,2015,6
+165,A Judeo-Bolsevizmus Tortenelem,2016,1
+165,A Judeo-Bolsevizmus Tortenelem,2017,8
+165,A Judeo-Bolsevizmus Tortenelem,2018,10
+165,A Judeo-Bolsevizmus Tortenelem,2019,2
+165,A Judeo-Bolsevizmus Tortenelem,2021,7
+166,A Kocsma,2007,69
+166,A Kocsma,2008,116
+166,A Kocsma,2009,239
+166,A Kocsma,2010,78
+166,A Kocsma,2011,11
+166,A Kocsma,2012,31
+166,A Kocsma,2013,14
+166,A Kocsma,2014,4
+166,A Kocsma,2015,8
+166,A Kocsma,2016,2
+166,A Kocsma,2017,4
+166,A Kocsma,2019,1
+166,A Kocsma,2020,1
+167,The Women's Forum,2007,1652
+167,The Women's Forum,2008,9102
+167,The Women's Forum,2009,9508
+167,The Women's Forum,2010,8236
+167,The Women's Forum,2011,6948
+167,The Women's Forum,2012,5762
+167,The Women's Forum,2013,4122
+167,The Women's Forum,2014,2420
+167,The Women's Forum,2015,1923
+167,The Women's Forum,2016,1908
+167,The Women's Forum,2017,1276
+167,The Women's Forum,2018,726
+167,The Women's Forum,2019,300
+167,The Women's Forum,2020,1257
+167,The Women's Forum,2021,461
+169,Sports,2001,2
+169,Sports,2002,35
+169,Sports,2003,58
+169,Sports,2005,66
+169,Sports,2006,37
+169,Sports,2007,302
+169,Sports,2008,2555
+169,Sports,2009,2823
+169,Sports,2010,3405
+169,Sports,2011,1522
+169,Sports,2012,2768
+169,Sports,2013,1675
+169,Sports,2014,2010
+169,Sports,2015,884
+169,Sports,2016,413
+169,Sports,2017,256
+169,Sports,2018,300
+169,Sports,2019,209
+169,Sports,2020,360
+169,Sports,2021,240
+171,Идеологија,2002,1
+171,Идеологија,2003,3
+171,Идеологија,2004,7
+171,Идеологија,2005,19
+171,Идеологија,2006,109
+171,Идеологија,2007,83
+171,Идеологија,2008,382
+171,Идеологија,2009,518
+171,Идеологија,2010,428
+171,Идеологија,2011,553
+171,Идеологија,2012,453
+171,Идеологија,2013,223
+171,Идеологија,2014,128
+171,Идеологија,2015,47
+171,Идеологија,2016,36
+171,Идеологија,2017,35
+171,Идеологија,2018,64
+171,Идеологија,2019,49
+171,Идеологија,2020,35
+171,Идеологија,2021,10
+174,Notizie,2001,4
+174,Notizie,2002,1
+174,Notizie,2003,77
+174,Notizie,2004,384
+174,Notizie,2006,518
+174,Notizie,2007,1776
+174,Notizie,2008,3806
+174,Notizie,2009,5747
+174,Notizie,2010,15764
+174,Notizie,2011,17323
+174,Notizie,2012,17978
+174,Notizie,2013,2851
+174,Notizie,2014,1427
+174,Notizie,2015,1290
+174,Notizie,2016,2372
+174,Notizie,2017,1408
+174,Notizie,2018,1733
+174,Notizie,2019,544
+174,Notizie,2020,31
+174,Notizie,2021,50
+174,Notizie,2022,1
+175,"Politica, potere e ideologie",2001,7
+175,"Politica, potere e ideologie",2003,39
+175,"Politica, potere e ideologie",2004,201
+175,"Politica, potere e ideologie",2006,118
+175,"Politica, potere e ideologie",2007,327
+175,"Politica, potere e ideologie",2008,2373
+175,"Politica, potere e ideologie",2009,3676
+175,"Politica, potere e ideologie",2010,7681
+175,"Politica, potere e ideologie",2011,7073
+175,"Politica, potere e ideologie",2012,9036
+175,"Politica, potere e ideologie",2013,1124
+175,"Politica, potere e ideologie",2014,1123
+175,"Politica, potere e ideologie",2015,711
+175,"Politica, potere e ideologie",2016,1206
+175,"Politica, potere e ideologie",2017,793
+175,"Politica, potere e ideologie",2018,1468
+175,"Politica, potere e ideologie",2019,357
+175,"Politica, potere e ideologie",2020,25
+175,"Politica, potere e ideologie",2021,17
+176,"Cultura, Scienza e Identita'",2002,22
+176,"Cultura, Scienza e Identita'",2003,58
+176,"Cultura, Scienza e Identita'",2004,213
+176,"Cultura, Scienza e Identita'",2006,534
+176,"Cultura, Scienza e Identita'",2007,627
+176,"Cultura, Scienza e Identita'",2008,3717
+176,"Cultura, Scienza e Identita'",2009,3206
+176,"Cultura, Scienza e Identita'",2010,8783
+176,"Cultura, Scienza e Identita'",2011,10315
+176,"Cultura, Scienza e Identita'",2012,7066
+176,"Cultura, Scienza e Identita'",2013,318
+176,"Cultura, Scienza e Identita'",2014,604
+176,"Cultura, Scienza e Identita'",2015,833
+176,"Cultura, Scienza e Identita'",2016,465
+176,"Cultura, Scienza e Identita'",2017,724
+176,"Cultura, Scienza e Identita'",2018,1454
+176,"Cultura, Scienza e Identita'",2019,406
+176,"Cultura, Scienza e Identita'",2020,6
+176,"Cultura, Scienza e Identita'",2021,13
+177,Multimedia,2002,69
+177,Multimedia,2003,10
+177,Multimedia,2006,87
+177,Multimedia,2007,142
+177,Multimedia,2008,846
+177,Multimedia,2009,1569
+177,Multimedia,2010,4057
+177,Multimedia,2011,2075
+177,Multimedia,2012,3235
+177,Multimedia,2013,246
+177,Multimedia,2014,538
+177,Multimedia,2015,824
+177,Multimedia,2016,858
+177,Multimedia,2017,648
+177,Multimedia,2018,637
+177,Multimedia,2019,77
+177,Multimedia,2020,1
+177,Multimedia,2021,1
+178,Il Bar,2002,4
+178,Il Bar,2003,119
+178,Il Bar,2004,139
+178,Il Bar,2006,885
+178,Il Bar,2007,682
+178,Il Bar,2008,2894
+178,Il Bar,2009,5931
+178,Il Bar,2010,16464
+178,Il Bar,2011,14073
+178,Il Bar,2012,17275
+178,Il Bar,2013,1667
+178,Il Bar,2014,2498
+178,Il Bar,2015,2456
+178,Il Bar,2016,4140
+178,Il Bar,2017,3686
+178,Il Bar,2018,8250
+178,Il Bar,2019,4031
+178,Il Bar,2020,16
+178,Il Bar,2021,11
+180,Nature and Environment,2008,1349
+180,Nature and Environment,2009,101
+180,Nature and Environment,2010,44
+180,Nature and Environment,2011,107
+180,Nature and Environment,2012,2603
+180,Nature and Environment,2013,5214
+180,Nature and Environment,2014,5444
+180,Nature and Environment,2015,3751
+180,Nature and Environment,2016,4903
+180,Nature and Environment,2017,5677
+180,Nature and Environment,2018,2936
+180,Nature and Environment,2019,2247
+180,Nature and Environment,2020,1450
+180,Nature and Environment,2021,2440
+181,Vijesti i aktualnosti,2006,21
+181,Vijesti i aktualnosti,2007,3550
+181,Vijesti i aktualnosti,2008,3228
+181,Vijesti i aktualnosti,2009,2021
+181,Vijesti i aktualnosti,2010,1030
+181,Vijesti i aktualnosti,2011,1630
+181,Vijesti i aktualnosti,2012,671
+181,Vijesti i aktualnosti,2013,2097
+181,Vijesti i aktualnosti,2014,2921
+181,Vijesti i aktualnosti,2015,1391
+181,Vijesti i aktualnosti,2016,494
+181,Vijesti i aktualnosti,2017,230
+181,Vijesti i aktualnosti,2018,85
+181,Vijesti i aktualnosti,2019,29
+181,Vijesti i aktualnosti,2020,13
+181,Vijesti i aktualnosti,2021,2
+182,Okrugli stol - opća rasprava,2007,4142
+182,Okrugli stol - opća rasprava,2008,3438
+182,Okrugli stol - opća rasprava,2009,1846
+182,Okrugli stol - opća rasprava,2010,728
+182,Okrugli stol - opća rasprava,2011,1037
+182,Okrugli stol - opća rasprava,2012,1049
+182,Okrugli stol - opća rasprava,2013,2614
+182,Okrugli stol - opća rasprava,2014,5320
+182,Okrugli stol - opća rasprava,2015,1013
+182,Okrugli stol - opća rasprava,2016,294
+182,Okrugli stol - opća rasprava,2017,144
+182,Okrugli stol - opća rasprava,2018,63
+182,Okrugli stol - opća rasprava,2019,26
+182,Okrugli stol - opća rasprava,2020,5
+182,Okrugli stol - opća rasprava,2021,19
+183,"Povijest, kultura i šport",2006,1115
+183,"Povijest, kultura i šport",2007,4790
+183,"Povijest, kultura i šport",2008,1611
+183,"Povijest, kultura i šport",2009,935
+183,"Povijest, kultura i šport",2010,384
+183,"Povijest, kultura i šport",2011,536
+183,"Povijest, kultura i šport",2012,572
+183,"Povijest, kultura i šport",2013,1025
+183,"Povijest, kultura i šport",2014,1857
+183,"Povijest, kultura i šport",2015,388
+183,"Povijest, kultura i šport",2016,77
+183,"Povijest, kultura i šport",2017,51
+183,"Povijest, kultura i šport",2018,6
+183,"Povijest, kultura i šport",2019,2
+183,"Povijest, kultura i šport",2020,7
+183,"Povijest, kultura i šport",2021,4
+186,Razno u Prazno,2007,976
+186,Razno u Prazno,2008,1676
+186,Razno u Prazno,2009,2725
+186,Razno u Prazno,2010,2056
+186,Razno u Prazno,2011,1556
+186,Razno u Prazno,2012,822
+186,Razno u Prazno,2013,1429
+186,Razno u Prazno,2014,2918
+186,Razno u Prazno,2015,883
+186,Razno u Prazno,2016,131
+186,Razno u Prazno,2017,62
+186,Razno u Prazno,2018,16
+186,Razno u Prazno,2019,12
+186,Razno u Prazno,2020,20
+186,Razno u Prazno,2021,3
+187,Portugal,2008,287
+187,Portugal,2009,1595
+187,Portugal,2010,1891
+187,Portugal,2011,1172
+187,Portugal,2012,388
+187,Portugal,2013,383
+187,Portugal,2014,424
+187,Portugal,2015,124
+187,Portugal,2016,49
+187,Portugal,2017,55
+187,Portugal,2018,71
+187,Portugal,2019,73
+187,Portugal,2020,51
+187,Portugal,2021,13
 191,Politics & Continuing Crises,2001,1
 191,Politics & Continuing Crises,2003,21
 191,Politics & Continuing Crises,2004,12
@@ -42,6 +1965,104 @@ forum_id,forum,year,records
 191,Politics & Continuing Crises,2020,20514
 191,Politics & Continuing Crises,2021,16757
 191,Politics & Continuing Crises,2022,5
+202,9/11 Truth,2001,193
+202,9/11 Truth,2002,301
+202,9/11 Truth,2003,276
+202,9/11 Truth,2004,625
+202,9/11 Truth,2005,1238
+202,9/11 Truth,2006,6514
+202,9/11 Truth,2007,4014
+202,9/11 Truth,2008,5191
+202,9/11 Truth,2009,7097
+202,9/11 Truth,2010,8564
+202,9/11 Truth,2011,3636
+202,9/11 Truth,2012,3933
+202,9/11 Truth,2013,3630
+202,9/11 Truth,2014,1551
+202,9/11 Truth,2015,1451
+202,9/11 Truth,2016,521
+202,9/11 Truth,2017,212
+202,9/11 Truth,2018,296
+202,9/11 Truth,2019,160
+202,9/11 Truth,2020,127
+202,9/11 Truth,2021,71
+203,Québec,2006,3
+203,Québec,2007,56
+203,Québec,2010,20
+203,Québec,2011,978
+203,Québec,2012,601
+203,Québec,2013,328
+203,Québec,2014,167
+203,Québec,2015,128
+203,Québec,2016,206
+203,Québec,2017,258
+203,Québec,2018,194
+203,Québec,2019,204
+203,Québec,2020,32
+203,Québec,2021,58
+204,Belgique,2011,466
+204,Belgique,2012,315
+204,Belgique,2013,116
+204,Belgique,2014,189
+204,Belgique,2015,127
+204,Belgique,2016,192
+204,Belgique,2017,318
+204,Belgique,2018,368
+204,Belgique,2019,188
+204,Belgique,2020,62
+204,Belgique,2021,49
+206,Ask a mechanic,2009,152
+206,Ask a mechanic,2010,190
+206,Ask a mechanic,2011,262
+206,Ask a mechanic,2012,230
+206,Ask a mechanic,2013,199
+206,Ask a mechanic,2014,141
+206,Ask a mechanic,2015,129
+206,Ask a mechanic,2016,158
+206,Ask a mechanic,2017,88
+206,Ask a mechanic,2018,73
+206,Ask a mechanic,2019,76
+206,Ask a mechanic,2020,101
+206,Ask a mechanic,2021,49
+207,Heating and AC,2011,92
+207,Heating and AC,2012,37
+207,Heating and AC,2013,22
+207,Heating and AC,2014,31
+207,Heating and AC,2015,17
+207,Heating and AC,2016,28
+207,Heating and AC,2017,34
+207,Heating and AC,2018,25
+207,Heating and AC,2019,11
+207,Heating and AC,2020,12
+207,Heating and AC,2021,10
+208,Histoire,2008,11
+208,Histoire,2009,96
+208,Histoire,2010,98
+208,Histoire,2011,1013
+208,Histoire,2012,1403
+208,Histoire,2013,467
+208,Histoire,2014,266
+208,Histoire,2015,201
+208,Histoire,2016,275
+208,Histoire,2017,148
+208,Histoire,2018,139
+208,Histoire,2019,155
+208,Histoire,2020,102
+208,Histoire,2021,102
+208,Histoire,2022,4
+211,LCR's Humor Forum,2006,8
+211,LCR's Humor Forum,2007,1
+211,LCR's Humor Forum,2011,426
+211,LCR's Humor Forum,2012,4238
+211,LCR's Humor Forum,2013,12523
+211,LCR's Humor Forum,2014,8909
+211,LCR's Humor Forum,2015,6511
+211,LCR's Humor Forum,2016,5236
+211,LCR's Humor Forum,2017,5456
+211,LCR's Humor Forum,2018,6995
+211,LCR's Humor Forum,2019,1635
+211,LCR's Humor Forum,2020,3480
+211,LCR's Humor Forum,2021,4394
 212,Gaming,2002,1
 212,Gaming,2005,24
 212,Gaming,2007,57
@@ -59,3 +2080,148 @@ forum_id,forum,year,records
 212,Gaming,2019,211
 212,Gaming,2020,360
 212,Gaming,2021,144
+214,"Swarmfront BUGS - ""Anti-racist is a codeword for anti-White!""",2011,641
+214,"Swarmfront BUGS - ""Anti-racist is a codeword for anti-White!""",2012,2004
+214,"Swarmfront BUGS - ""Anti-racist is a codeword for anti-White!""",2013,3329
+214,"Swarmfront BUGS - ""Anti-racist is a codeword for anti-White!""",2014,894
+214,"Swarmfront BUGS - ""Anti-racist is a codeword for anti-White!""",2015,572
+214,"Swarmfront BUGS - ""Anti-racist is a codeword for anti-White!""",2016,360
+214,"Swarmfront BUGS - ""Anti-racist is a codeword for anti-White!""",2017,138
+214,"Swarmfront BUGS - ""Anti-racist is a codeword for anti-White!""",2018,203
+214,"Swarmfront BUGS - ""Anti-racist is a codeword for anti-White!""",2019,180
+214,"Swarmfront BUGS - ""Anti-racist is a codeword for anti-White!""",2020,53
+214,"Swarmfront BUGS - ""Anti-racist is a codeword for anti-White!""",2021,22
+215,Photography,2004,1
+215,Photography,2011,11
+215,Photography,2012,49
+215,Photography,2013,60
+215,Photography,2014,53
+215,Photography,2015,13
+215,Photography,2016,67
+215,Photography,2017,22
+215,Photography,2018,14
+215,Photography,2019,7
+215,Photography,2020,33
+215,Photography,2021,22
+216,STOP WHITE GENOCIDE messages to White House,2012,3385
+216,STOP WHITE GENOCIDE messages to White House,2013,3056
+216,STOP WHITE GENOCIDE messages to White House,2014,1634
+216,STOP WHITE GENOCIDE messages to White House,2015,1130
+216,STOP WHITE GENOCIDE messages to White House,2016,477
+216,STOP WHITE GENOCIDE messages to White House,2017,130
+216,STOP WHITE GENOCIDE messages to White House,2018,614
+216,STOP WHITE GENOCIDE messages to White House,2019,379
+216,STOP WHITE GENOCIDE messages to White House,2020,135
+216,STOP WHITE GENOCIDE messages to White House,2021,31
+217,Introduction and FAQ,2013,80
+217,Introduction and FAQ,2014,147
+217,Introduction and FAQ,2015,82
+217,Introduction and FAQ,2016,63
+217,Introduction and FAQ,2017,39
+217,Introduction and FAQ,2018,29
+217,Introduction and FAQ,2019,41
+217,Introduction and FAQ,2020,31
+219,New Members Introduce Yourselves,2001,51
+219,New Members Introduce Yourselves,2002,71
+219,New Members Introduce Yourselves,2003,471
+219,New Members Introduce Yourselves,2004,332
+219,New Members Introduce Yourselves,2005,1012
+219,New Members Introduce Yourselves,2006,904
+219,New Members Introduce Yourselves,2007,1270
+219,New Members Introduce Yourselves,2008,1224
+219,New Members Introduce Yourselves,2009,906
+219,New Members Introduce Yourselves,2010,466
+219,New Members Introduce Yourselves,2011,333
+219,New Members Introduce Yourselves,2012,278
+219,New Members Introduce Yourselves,2013,234
+219,New Members Introduce Yourselves,2014,5894
+219,New Members Introduce Yourselves,2015,10265
+219,New Members Introduce Yourselves,2016,8836
+219,New Members Introduce Yourselves,2017,7931
+219,New Members Introduce Yourselves,2018,5173
+219,New Members Introduce Yourselves,2019,7760
+219,New Members Introduce Yourselves,2020,9569
+219,New Members Introduce Yourselves,2021,6536
+219,New Members Introduce Yourselves,2022,2
+222,The Eternal Flame,2007,277
+222,The Eternal Flame,2008,246
+222,The Eternal Flame,2009,57
+222,The Eternal Flame,2010,392
+222,The Eternal Flame,2011,280
+222,The Eternal Flame,2012,478
+222,The Eternal Flame,2013,399
+222,The Eternal Flame,2014,457
+222,The Eternal Flame,2015,280
+222,The Eternal Flame,2016,301
+222,The Eternal Flame,2017,419
+222,The Eternal Flame,2018,375
+222,The Eternal Flame,2019,367
+222,The Eternal Flame,2020,450
+222,The Eternal Flame,2021,294
+228,Computer Talks,2005,44
+228,Computer Talks,2012,24
+228,Computer Talks,2013,9
+228,Computer Talks,2014,509
+228,Computer Talks,2015,1089
+228,Computer Talks,2016,646
+228,Computer Talks,2017,746
+228,Computer Talks,2018,368
+228,Computer Talks,2019,482
+228,Computer Talks,2020,382
+228,Computer Talks,2021,374
+230,Family and friends,2005,7
+230,Family and friends,2006,12
+230,Family and friends,2007,75
+230,Family and friends,2008,37
+230,Family and friends,2009,14
+230,Family and friends,2010,7
+230,Family and friends,2011,8
+230,Family and friends,2012,3
+230,Family and friends,2013,7
+230,Family and friends,2014,127
+230,Family and friends,2015,86
+230,Family and friends,2016,113
+230,Family and friends,2017,20
+230,Family and friends,2018,14
+230,Family and friends,2019,31
+230,Family and friends,2020,38
+230,Family and friends,2021,43
+231,Stormfront Radio Show,2014,219
+231,Stormfront Radio Show,2015,285
+231,Stormfront Radio Show,2016,689
+231,Stormfront Radio Show,2017,691
+231,Stormfront Radio Show,2018,544
+231,Stormfront Radio Show,2019,323
+231,Stormfront Radio Show,2020,266
+231,Stormfront Radio Show,2021,162
+232,Stormfront Hellenic / Greece,2018,132
+232,Stormfront Hellenic / Greece,2019,263
+232,Stormfront Hellenic / Greece,2020,70
+232,Stormfront Hellenic / Greece,2021,24
+233,Νέα / Ειδήσεις / News,2018,24
+233,Νέα / Ειδήσεις / News,2019,89
+233,Νέα / Ειδήσεις / News,2020,19
+233,Νέα / Ειδήσεις / News,2021,8
+234,Ακτιβισμός / Πολιτική Δράση / Political Activism,2018,17
+234,Ακτιβισμός / Πολιτική Δράση / Political Activism,2019,51
+234,Ακτιβισμός / Πολιτική Δράση / Political Activism,2020,11
+234,Ακτιβισμός / Πολιτική Δράση / Political Activism,2021,19
+235,Ιδεολογία / Φυλετισμός / Ideology / Tribalism,2018,1
+235,Ιδεολογία / Φυλετισμός / Ideology / Tribalism,2019,5
+235,Ιδεολογία / Φυλετισμός / Ideology / Tribalism,2020,2
+236,Ιστορικά θέματα / Historical issues and debates,2018,13
+236,Ιστορικά θέματα / Historical issues and debates,2019,113
+236,Ιστορικά θέματα / Historical issues and debates,2020,29
+236,Ιστορικά θέματα / Historical issues and debates,2021,13
+237,Διασκέδαση / Entertainment,2018,16
+237,Διασκέδαση / Entertainment,2019,24
+237,Διασκέδαση / Entertainment,2021,1
+239,Stormfront News Service,2016,66
+239,Stormfront News Service,2017,302
+239,Stormfront News Service,2018,63
+239,Stormfront News Service,2019,116
+239,Stormfront News Service,2020,151
+239,Stormfront News Service,2021,85
+241,Coronavirus (Covid-19),2020,15372
+241,Coronavirus (Covid-19),2021,8623
+241,Coronavirus (Covid-19),2022,6

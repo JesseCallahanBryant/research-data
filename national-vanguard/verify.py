@@ -25,8 +25,8 @@ def verify():
     full = (ROOT / "articles.csv").exists()
     for line in (ROOT / "SHA256SUMS").read_text().splitlines():
         expected, name = line.split("  ", 1)
-        if name in ("articles.csv", "START HERE.html") and not (ROOT / name).exists():
-            print(f"{name} absent. Download the release ZIP to check this file.")
+        if name == "articles.csv" and not (ROOT / name).exists():
+            print(f"{name} absent. Download articles.csv to check the full text.")
             continue
         check(hashlib.sha256((ROOT / name).read_bytes()).hexdigest() == expected, name)
 

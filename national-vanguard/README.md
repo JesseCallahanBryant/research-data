@@ -6,15 +6,10 @@ This dataset contains the full saved text of **7,932 website entries** dated Sep
 
 **Content warning.** The titles and texts contain racist, antisemitic and other extremist material.
 
-## Download and read
+## Data files
 
-[**Download the complete dataset and offline reader (ZIP)**](https://github.com/JesseCallahanBryant/research-data/releases/download/national-vanguard-v1.0/national-vanguard-v1.0.zip)
-
-1. Download the ZIP and extract it. You do not need a GitHub account.
-2. Open **START HERE.html** in a current web browser. Search the titles or full texts, filter by year, editor or selection, then click any title to read it. The reader works offline.
-3. For spreadsheet work, open **article_index.csv** in Excel or Numbers. For text analysis, load **articles.csv** in R or Python. These two files describe the same postings and share the same IDs.
-
-You can also download just the [full-text CSV](https://github.com/JesseCallahanBryant/research-data/releases/download/national-vanguard-v1.0/articles.csv) or the [spreadsheet index](https://raw.githubusercontent.com/JesseCallahanBryant/research-data/national-vanguard-v1.0/national-vanguard/article_index.csv). The full text and reader are release assets. GitHub’s automatic source code downloads contain the index, summary tables, documentation and verification code.
+- [Download articles.csv (76 MB)](https://github.com/JesseCallahanBryant/research-data/raw/refs/heads/main/national-vanguard/articles.csv) for the full text and metadata of all 7,932 postings.
+- [Download article_index.csv (1 MB)](https://github.com/JesseCallahanBryant/research-data/raw/refs/heads/main/national-vanguard/article_index.csv) for the same records without the text. Use this file in Excel or Numbers.
 
 For help with the files or questions about collection methods, email [jesse.callahan.bryant@gmail.com](mailto:jesse.callahan.bryant@gmail.com?subject=National%20Vanguard%20data%20request).
 
@@ -72,7 +67,7 @@ The documented environment and ecology tests reproduce the saved selections. The
 - [Monthly counts](monthly_counts.csv) include every month in the covered period, including months with no observed postings.
 - [Selection rules](selection_rules.csv) list the matching terms and evidence. [Selection overlap](selection_overlap.csv) gives pairwise intersection counts, with each selection’s size on the diagonal.
 
-Run `python3 verify.py` in the extracted folder with Python 3.9 or later. The script checks the files against `SHA256SUMS`, recalculates the summaries and compares the full texts to the index and keyword tests. Without the release assets, it reports missing files and runs the index checks.
+Run `python3 verify.py` in this folder with Python 3.9 or later. The script checks the files against `SHA256SUMS`, recalculates the summaries and compares the full texts to the index and keyword tests. Without articles.csv, it reports missing files and runs the index checks.
 
 ## Suggested citation
 
